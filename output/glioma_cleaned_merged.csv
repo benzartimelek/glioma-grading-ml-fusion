@@ -1,1127 +1,1122 @@
-grade,gender,age_at_diagnosis,race,project,case_id,primary_diagnosis,atrx,bcor,cic,csmd3,egfr,fat4,fubp1,grin2a,idh1,idh2,muc16,nf1,notch1,pdgfra,pik3ca,pik3r1,pten,rb1,smarca4,tp53
-GBM,Unknown,,  ,TCGA-GBM,TCGA-28-2501,--,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-GBM,Unknown,,  ,TCGA-GBM,TCGA-28-2510,--,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Unknown,,  ,TCGA-GBM,TCGA-16-1048,--,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-LGG,Unknown,,  ,TCGA-LGG,TCGA-R8-A6YH,--,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,,white,TCGA-LGG,TCGA-W9-A837,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,14.0,white,TCGA-LGG,TCGA-HT-7483,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,14.42,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,17.0,white,TCGA-LGG,TCGA-DB-5278,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,19.0,white,TCGA-LGG,TCGA-TM-A84T,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,19.15,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,20.0,white,TCGA-LGG,TCGA-FG-A70Y,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,20.0,white,TCGA-LGG,TCGA-HT-7877,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,20.0,white,TCGA-LGG,TCGA-P5-A5EW,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,20.0,white,TCGA-LGG,TCGA-HT-A61A,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,20.0,white,TCGA-LGG,TCGA-WY-A85A,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
-LGG,Male,20.0,white,TCGA-LGG,TCGA-DB-A64S,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,20.23,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,20.32,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,20.84,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,20.98,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,21.0,white,TCGA-LGG,TCGA-P5-A72X,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,21.0,white,TCGA-GBM,TCGA-06-2570,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1
-LGG,Male,21.0,white,TCGA-LGG,TCGA-HT-7602,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,21.0,black or african american,TCGA-GBM,TCGA-06-A5U0,Glioblastoma,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-0,0,21.67,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,21.76,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,22.0,white,TCGA-LGG,TCGA-HT-A74L,Mixed glioma,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
-LGG,Female,22.0,white,TCGA-LGG,TCGA-S9-A6U1,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,22.0,white,TCGA-LGG,TCGA-HT-A61B,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,22.0,white,TCGA-LGG,TCGA-CS-6666,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,22.0,white,TCGA-LGG,TCGA-P5-A730,Mixed glioma,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
-0,1,22.65,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,0,22.82,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,22.84,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,23.0,white,TCGA-LGG,TCGA-QH-A6XA,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,23.0,white,TCGA-GBM,TCGA-06-5416,Glioblastoma,1,1,1,1,1,1,1,1,0,1,1,1,0,1,1,1,0,1,1,1
-LGG,Male,23.0,white,TCGA-LGG,TCGA-FG-5963,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
-LGG,Female,23.0,white,TCGA-LGG,TCGA-FG-6691,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,23.0,white,TCGA-GBM,TCGA-14-1456,Glioblastoma,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1
-LGG,Female,23.0,white,TCGA-LGG,TCGA-DU-6408,"Oligodendroglioma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,23.01,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,23.3,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,23.96,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,24.0,white,TCGA-LGG,TCGA-HT-7857,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-GBM,Female,24.0,black or african american,TCGA-GBM,TCGA-06-2569,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
-LGG,Female,24.0,not reported,TCGA-LGG,TCGA-DB-A64R,"Oligodendroglioma, NOS",0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,24.0,white,TCGA-LGG,TCGA-VM-A8CH,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,24.0,white,TCGA-LGG,TCGA-S9-A6U8,"Astrocytoma, NOS",1,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-LGG,Male,24.0,white,TCGA-LGG,TCGA-WY-A85B,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,24.0,white,TCGA-LGG,TCGA-HT-A5RB,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-GBM,Male,24.0,white,TCGA-GBM,TCGA-12-0773,Glioblastoma,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-0,0,24.14,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,0,24.23,0,,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-0,1,24.65,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,25.0,white,TCGA-LGG,TCGA-DU-7011,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,25.0,white,TCGA-LGG,TCGA-S9-A7J2,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,25.0,white,TCGA-LGG,TCGA-VM-A8CE,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,25.0,white,TCGA-LGG,TCGA-DU-6542,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,25.0,not reported,TCGA-LGG,TCGA-DB-A75P,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,25.0,white,TCGA-LGG,TCGA-HT-7610,Mixed glioma,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,25.0,white,TCGA-LGG,TCGA-TQ-A7RS,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0
-LGG,Female,25.0,white,TCGA-LGG,TCGA-TQ-A7RJ,Mixed glioma,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-GBM,Male,25.0,white,TCGA-GBM,TCGA-32-4208,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,25.0,white,TCGA-LGG,TCGA-FN-7833,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,0,25.22,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,25.27,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,25.52,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,25.68,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,26.0,white,TCGA-LGG,TCGA-HT-7476,"Astrocytoma, NOS",1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1
-LGG,Male,26.0,white,TCGA-LGG,TCGA-HT-7676,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,26.0,white,TCGA-LGG,TCGA-DB-A4XC,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,26.0,white,TCGA-LGG,TCGA-HT-8108,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,26.0,white,TCGA-LGG,TCGA-E1-A7YV,Mixed glioma,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,26.0,white,TCGA-LGG,TCGA-KT-A74X,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0
-0,1,26.12,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,26.47,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,26.57,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,27.0,white,TCGA-LGG,TCGA-P5-A5ET,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
-LGG,Female,27.0,white,TCGA-LGG,TCGA-FG-A4MT,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-LGG,Male,27.0,white,TCGA-LGG,TCGA-S9-A7R7,"Astrocytoma, NOS",1,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1
-LGG,Female,27.0,white,TCGA-LGG,TCGA-DB-A4XE,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,27.0,white,TCGA-LGG,TCGA-TQ-A7RV,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
-LGG,Female,27.0,white,TCGA-LGG,TCGA-DU-A6S7,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,27.0,white,TCGA-LGG,TCGA-QH-A6X3,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,27.0,white,TCGA-LGG,TCGA-TQ-A7RF,"Oligodendroglioma, anaplastic",0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,27.0,white,TCGA-LGG,TCGA-E1-A7YY,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,1,27.79,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,27.85,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,27.88,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,28.0,white,TCGA-LGG,TCGA-S9-A7R3,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,28.0,white,TCGA-LGG,TCGA-HT-7858,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,28.0,white,TCGA-LGG,TCGA-QH-A65X,Mixed glioma,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
-LGG,Male,28.0,white,TCGA-LGG,TCGA-FG-7634,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
-LGG,Male,28.0,white,TCGA-LGG,TCGA-S9-A6U6,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,28.0,white,TCGA-LGG,TCGA-E1-A7YW,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,28.0,white,TCGA-LGG,TCGA-HT-7473,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,28.22,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,28.32,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,28.53,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,28.94,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,29.0,white,TCGA-LGG,TCGA-HT-7686,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,29.0,white,TCGA-LGG,TCGA-TQ-A7RK,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,29.0,white,TCGA-LGG,TCGA-HT-7681,Mixed glioma,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
-LGG,Male,29.0,white,TCGA-LGG,TCGA-HT-7873,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,29.0,white,TCGA-LGG,TCGA-DB-A75O,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,29.0,white,TCGA-LGG,TCGA-DU-8163,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,29.0,white,TCGA-LGG,TCGA-HT-7695,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,29.0,white,TCGA-LGG,TCGA-HT-7603,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,29.0,black or african american,TCGA-LGG,TCGA-TQ-A7RO,Mixed glioma,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0
-LGG,Male,29.0,white,TCGA-LGG,TCGA-DU-5853,Mixed glioma,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-LGG,Male,29.0,white,TCGA-LGG,TCGA-S9-A6WO,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,29.0,white,TCGA-LGG,TCGA-DU-8166,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,29.0,white,TCGA-LGG,TCGA-HT-7690,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,29.0,white,TCGA-LGG,TCGA-DH-5142,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,29.13,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,29.22,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,29.24,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,29.36,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,29.41,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,29.58,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,29.6,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,29.64,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,29.8,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,29.93,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,30.0,white,TCGA-LGG,TCGA-P5-A5F1,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,30.0,white,TCGA-LGG,TCGA-RY-A843,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,30.0,white,TCGA-LGG,TCGA-HT-7469,"Oligodendroglioma, anaplastic",1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1
-GBM,Male,30.0,white,TCGA-GBM,TCGA-06-0882,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Female,30.0,white,TCGA-LGG,TCGA-HT-7902,Mixed glioma,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-LGG,Male,30.0,white,TCGA-LGG,TCGA-DB-A4XA,Mixed glioma,0,0,1,0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0
-LGG,Male,30.0,white,TCGA-LGG,TCGA-HT-7468,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
-LGG,Male,30.0,white,TCGA-LGG,TCGA-TM-A84I,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,30.0,white,TCGA-LGG,TCGA-HT-7606,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,1,1
-LGG,Male,30.0,white,TCGA-LGG,TCGA-FG-8191,"Oligodendroglioma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,30.0,white,TCGA-LGG,TCGA-S9-A7J0,"Oligodendroglioma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,30.0,white,TCGA-LGG,TCGA-HT-7601,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,30.0,asian,TCGA-GBM,TCGA-06-0129,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1
-LGG,Male,30.0,white,TCGA-LGG,TCGA-TM-A7C5,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,30.0,white,TCGA-LGG,TCGA-DH-5143,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,30.0,white,TCGA-LGG,TCGA-HT-8012,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
-GBM,Female,30.0,black or african american,TCGA-GBM,TCGA-06-A7TL,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,30.0,white,TCGA-LGG,TCGA-HT-8563,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,30.0,white,TCGA-LGG,TCGA-FG-6689,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,30.0,white,TCGA-LGG,TCGA-DH-A7UT,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,30.0,white,TCGA-LGG,TCGA-HT-7880,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1
-0,1,30.09,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,30.09,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,30.16,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,30.31,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,30.35,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,0,30.72,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,30.81,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,30.92,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,30.95,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,30.97,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,31.0,white,TCGA-LGG,TCGA-E1-5311,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
-LGG,Female,31.0,white,TCGA-LGG,TCGA-DU-6396,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,31.0,white,TCGA-GBM,TCGA-06-0221,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,31.0,white,TCGA-LGG,TCGA-HW-8321,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,31.0,white,TCGA-LGG,TCGA-TM-A84L,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,31.0,white,TCGA-LGG,TCGA-CS-4938,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,31.0,white,TCGA-LGG,TCGA-S9-A6WG,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,31.0,white,TCGA-LGG,TCGA-FG-7638,"Oligodendroglioma, anaplastic",1,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
-LGG,Male,31.0,white,TCGA-LGG,TCGA-DU-6395,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,31.0,white,TCGA-LGG,TCGA-DU-6401,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,31.0,white,TCGA-LGG,TCGA-HT-7879,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,31.0,not reported,TCGA-LGG,TCGA-DB-A64Q,Mixed glioma,0,0,1,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0
-LGG,Male,31.0,not reported,TCGA-LGG,TCGA-CS-6290,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,31.0,white,TCGA-LGG,TCGA-TM-A84Q,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,31.0,white,TCGA-LGG,TCGA-FG-7641,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,31.0,white,TCGA-LGG,TCGA-FG-8187,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,31.0,white,TCGA-GBM,TCGA-14-1821,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,1
-LGG,Female,31.0,black or african american,TCGA-LGG,TCGA-E1-A7Z3,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,0,31.03,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,31.29,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,31.42,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,31.48,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,31.51,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,31.51,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,31.72,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,31.75,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,31.82,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,31.95,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,31.99,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,32.0,white,TCGA-LGG,TCGA-TQ-A7RW,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,32.0,white,TCGA-LGG,TCGA-HT-8111,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,32.0,white,TCGA-LGG,TCGA-TQ-A7RN,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,32.0,white,TCGA-LGG,TCGA-DH-5141,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
-LGG,Male,32.0,white,TCGA-LGG,TCGA-TM-A84C,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-LGG,Female,32.0,white,TCGA-LGG,TCGA-DU-7009,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,32.0,white,TCGA-LGG,TCGA-WY-A858,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
-LGG,Female,32.0,white,TCGA-LGG,TCGA-QH-A65S,Mixed glioma,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,32.0,white,TCGA-LGG,TCGA-DU-A7TC,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,32.0,white,TCGA-GBM,TCGA-06-0151,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,32.0,white,TCGA-LGG,TCGA-E1-A7YE,"Astrocytoma, anaplastic",1,0,0,0,0,1,0,0,1,0,1,0,0,0,0,1,0,0,0,1
-LGG,Male,32.0,white,TCGA-LGG,TCGA-DB-5276,Mixed glioma,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,32.0,white,TCGA-LGG,TCGA-DB-A4XD,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,32.0,white,TCGA-LGG,TCGA-DU-A7TA,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1
-0,0,32.15,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,32.32,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,32.33,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,32.37,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,32.45,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,1,32.47,0,,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-0,0,32.54,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,1,32.73,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,33.0,white,TCGA-LGG,TCGA-P5-A5F0,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,1,0,1,0,0,0,0,0
-LGG,Female,33.0,white,TCGA-LGG,TCGA-E1-A7YI,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,33.0,white,TCGA-LGG,TCGA-DU-7007,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,33.0,white,TCGA-LGG,TCGA-FG-A711,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,33.0,white,TCGA-LGG,TCGA-DU-7299,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1
-LGG,Male,33.0,white,TCGA-LGG,TCGA-HT-7480,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,33.0,white,TCGA-GBM,TCGA-81-5911,Glioblastoma,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
-LGG,Male,33.0,not reported,TCGA-LGG,TCGA-VM-A8CB,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,33.0,white,TCGA-LGG,TCGA-FG-8189,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
-LGG,Male,33.0,white,TCGA-LGG,TCGA-QH-A86X,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,33.0,white,TCGA-LGG,TCGA-HT-A74J,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,33.0,white,TCGA-LGG,TCGA-S9-A7IS,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0
-LGG,Female,33.0,white,TCGA-LGG,TCGA-HT-A5R5,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,33.0,white,TCGA-LGG,TCGA-S9-A6U5,"Astrocytoma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
-LGG,Female,33.0,white,TCGA-LGG,TCGA-HT-A5R7,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,33.0,black or african american,TCGA-LGG,TCGA-DU-A5TW,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-LGG,Male,33.0,white,TCGA-LGG,TCGA-DU-A5TP,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,33.0,white,TCGA-GBM,TCGA-27-1836,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,33.0,white,TCGA-LGG,TCGA-DB-A4X9,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,33.0,white,TCGA-LGG,TCGA-DB-5273,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,1,33.02,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-0,0,33.16,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,33.21,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,0,33.27,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,33.48,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,33.53,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,33.53,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,33.93,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,33.96,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,34.0,white,TCGA-GBM,TCGA-12-3653,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,34.0,white,TCGA-LGG,TCGA-DB-A4XG,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0
-LGG,Female,34.0,white,TCGA-LGG,TCGA-HW-8319,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,34.0,asian,TCGA-LGG,TCGA-F6-A8O3,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0
-LGG,Female,34.0,white,TCGA-LGG,TCGA-FG-A60L,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,34.0,white,TCGA-LGG,TCGA-DU-5847,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0
-LGG,Male,34.0,white,TCGA-LGG,TCGA-HT-7609,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,34.0,white,TCGA-LGG,TCGA-WY-A859,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-LGG,Male,34.0,white,TCGA-LGG,TCGA-E1-5305,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,34.0,white,TCGA-GBM,TCGA-27-2521,Glioblastoma,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,34.0,white,TCGA-LGG,TCGA-FG-A60K,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,34.0,white,TCGA-LGG,TCGA-DB-5277,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,34.0,white,TCGA-LGG,TCGA-P5-A781,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,34.0,white,TCGA-LGG,TCGA-DU-5870,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0
-LGG,Male,34.0,white,TCGA-LGG,TCGA-HT-A74O,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-LGG,Male,34.0,white,TCGA-LGG,TCGA-S9-A6WE,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-1,1,34.3,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,1,34.38,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,34.44,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,34.52,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,34.65,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,34.84,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,34.93,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,35.0,white,TCGA-LGG,TCGA-FG-8182,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-LGG,Female,35.0,white,TCGA-LGG,TCGA-DU-6407,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,35.0,white,TCGA-LGG,TCGA-DU-A6S6,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,35.0,white,TCGA-LGG,TCGA-DU-A7T8,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,35.0,white,TCGA-LGG,TCGA-HT-7856,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0
-LGG,Female,35.0,asian,TCGA-LGG,TCGA-VW-A7QS,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
-LGG,Male,35.0,white,TCGA-LGG,TCGA-S9-A7R1,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,35.0,white,TCGA-LGG,TCGA-DU-6392,"Astrocytoma, anaplastic",1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,1,1,1,1
-LGG,Male,35.0,white,TCGA-LGG,TCGA-HW-A5KM,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,35.0,white,TCGA-LGG,TCGA-P5-A72W,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,35.0,white,TCGA-LGG,TCGA-E1-A7Z4,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,35.0,white,TCGA-LGG,TCGA-P5-A5F4,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,35.0,white,TCGA-LGG,TCGA-P5-A5EU,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1
-LGG,Female,35.0,white,TCGA-LGG,TCGA-S9-A7QY,Mixed glioma,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
-LGG,Male,35.0,white,TCGA-LGG,TCGA-HW-7491,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0
-0,1,35.07,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,0,35.12,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,0,35.17,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,35.18,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,35.19,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,35.65,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,35.89,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,36.0,white,TCGA-GBM,TCGA-19-4065,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-LGG,Male,36.0,white,TCGA-LGG,TCGA-HT-7611,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,36.0,white,TCGA-LGG,TCGA-S9-A7QX,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-LGG,Female,36.0,white,TCGA-LGG,TCGA-DB-A75L,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
-GBM,Male,36.0,white,TCGA-GBM,TCGA-27-1837,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Male,36.0,white,TCGA-LGG,TCGA-DB-5275,Mixed glioma,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-LGG,Female,36.0,white,TCGA-LGG,TCGA-P5-A5F2,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1
-LGG,Male,36.0,white,TCGA-LGG,TCGA-TM-A84S,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
-GBM,Female,36.0,white,TCGA-GBM,TCGA-12-0616,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,36.0,not reported,TCGA-LGG,TCGA-VV-A86M,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,36.0,white,TCGA-LGG,TCGA-S9-A6U9,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,36.0,white,TCGA-LGG,TCGA-HW-8320,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,36.0,white,TCGA-LGG,TCGA-WY-A85C,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,36.0,white,TCGA-LGG,TCGA-HT-8114,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,36.0,white,TCGA-GBM,TCGA-16-1460,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,36.0,white,TCGA-LGG,TCGA-HT-7478,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1
-LGG,Female,36.0,white,TCGA-LGG,TCGA-HT-A616,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,36.0,white,TCGA-LGG,TCGA-TQ-A7RG,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,0,36.13,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,1,36.16,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,36.2,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,0,36.45,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,36.85,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,36.97,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,36.98,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,37.0,white,TCGA-LGG,TCGA-FG-8185,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,37.0,not reported,TCGA-LGG,TCGA-VM-A8C9,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-LGG,Female,37.0,white,TCGA-LGG,TCGA-DU-5871,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,37.0,white,TCGA-LGG,TCGA-DB-5274,Mixed glioma,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,37.0,white,TCGA-LGG,TCGA-HT-8013,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,37.0,white,TCGA-LGG,TCGA-TQ-A7RI,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,37.0,white,TCGA-LGG,TCGA-P5-A77W,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,37.0,white,TCGA-LGG,TCGA-HW-7486,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,37.0,white,TCGA-LGG,TCGA-HT-7471,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,37.0,white,TCGA-LGG,TCGA-CS-4943,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,37.0,white,TCGA-LGG,TCGA-HT-A618,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,37.0,black or african american,TCGA-LGG,TCGA-DU-A6S2,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,37.0,asian,TCGA-LGG,TCGA-FG-A87N,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
-LGG,Male,37.0,white,TCGA-LGG,TCGA-HT-7470,"Oligodendroglioma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1
-0,0,37.09,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,0,37.14,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,37.22,0,,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-0,0,37.29,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,37.44,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,37.65,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,38.0,white,TCGA-LGG,TCGA-DB-A4XB,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,38.0,white,TCGA-LGG,TCGA-QH-A6CZ,Mixed glioma,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,38.0,white,TCGA-LGG,TCGA-HT-A615,"Oligodendroglioma, NOS",0,0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,38.0,white,TCGA-LGG,TCGA-HT-7605,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,38.0,white,TCGA-LGG,TCGA-DB-A64U,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,38.0,white,TCGA-LGG,TCGA-TQ-A7RR,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,38.0,white,TCGA-LGG,TCGA-QH-A65R,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,38.0,black or african american,TCGA-GBM,TCGA-14-3477,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,38.0,white,TCGA-LGG,TCGA-QH-A870,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,38.0,white,TCGA-GBM,TCGA-12-0827,Glioblastoma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,38.0,white,TCGA-LGG,TCGA-S9-A6TU,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,38.0,white,TCGA-LGG,TCGA-E1-5322,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,38.0,white,TCGA-LGG,TCGA-DB-5270,Mixed glioma,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-LGG,Male,38.0,white,TCGA-LGG,TCGA-QH-A6CY,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,38.0,white,TCGA-LGG,TCGA-P5-A735,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,38.0,black or african american,TCGA-LGG,TCGA-HT-7881,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,38.0,white,TCGA-LGG,TCGA-TQ-A7RQ,"Oligodendroglioma, NOS",0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,38.0,white,TCGA-LGG,TCGA-HW-7489,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,38.0,black or african american,TCGA-LGG,TCGA-DU-7298,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1
-LGG,Male,38.0,white,TCGA-LGG,TCGA-E1-5303,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,38.0,white,TCGA-LGG,TCGA-DH-5140,Mixed glioma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
-GBM,Female,38.0,white,TCGA-GBM,TCGA-12-0826,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,38.0,white,TCGA-LGG,TCGA-S9-A6WN,"Astrocytoma, anaplastic",0,0,0,1,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
-LGG,Male,38.0,white,TCGA-LGG,TCGA-HT-7472,"Oligodendroglioma, NOS",1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,1,38.02,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,0,38.04,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,1,38.07,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,38.3,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,38.39,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,38.53,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,1,38.56,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,1,38.59,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,38.63,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,38.75,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,38.88,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,0,38.91,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,39.0,white,TCGA-LGG,TCGA-CS-6667,"Astrocytoma, NOS",0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,39.0,white,TCGA-LGG,TCGA-P5-A5EZ,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-GBM,Male,39.0,white,TCGA-GBM,TCGA-14-1451,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
-LGG,Male,39.0,white,TCGA-LGG,TCGA-CS-5393,"Astrocytoma, anaplastic",0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
-LGG,Male,39.0,white,TCGA-LGG,TCGA-S9-A7IY,Mixed glioma,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0
-GBM,Male,39.0,black or african american,TCGA-GBM,TCGA-19-A60I,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
-LGG,Male,39.0,white,TCGA-LGG,TCGA-HT-7855,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
-LGG,Male,39.0,black or african american,TCGA-LGG,TCGA-TQ-A7RH,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,39.0,white,TCGA-LGG,TCGA-HW-7487,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,39.0,white,TCGA-LGG,TCGA-HW-8322,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,0
-GBM,Female,39.0,white,TCGA-GBM,TCGA-06-0650,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Female,39.0,white,TCGA-LGG,TCGA-S9-A6TZ,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,39.0,white,TCGA-LGG,TCGA-DU-7019,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
-LGG,Female,39.0,white,TCGA-LGG,TCGA-TM-A7C4,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,39.0,white,TCGA-LGG,TCGA-FG-5965,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,39.0,white,TCGA-GBM,TCGA-19-1788,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,39.0,white,TCGA-LGG,TCGA-HT-7481,"Oligodendroglioma, NOS",0,0,0,0,0,0,1,0,1,0,0,0,1,0,1,1,0,0,0,0
-LGG,Male,39.0,white,TCGA-LGG,TCGA-P5-A5EV,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
-0,1,39.01,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,0,39.16,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,39.95,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,39.98,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,40.0,white,TCGA-LGG,TCGA-R8-A6MK,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,40.0,white,TCGA-LGG,TCGA-DU-5851,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,40.0,black or african american,TCGA-GBM,TCGA-14-4157,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,40.0,white,TCGA-GBM,TCGA-28-1750,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Male,40.0,white,TCGA-LGG,TCGA-S9-A89Z,"Astrocytoma, anaplastic",0,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-GBM,Male,40.0,white,TCGA-GBM,TCGA-12-0820,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,40.0,white,TCGA-GBM,TCGA-32-4209,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,40.0,white,TCGA-LGG,TCGA-HT-8018,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,40.0,white,TCGA-LGG,TCGA-CS-5394,"Astrocytoma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0
-LGG,Male,40.0,white,TCGA-LGG,TCGA-TM-A84B,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Male,40.0,white,TCGA-LGG,TCGA-DB-A64P,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
-GBM,Male,40.0,black or african american,TCGA-GBM,TCGA-19-A6J5,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1
-LGG,Male,40.0,white,TCGA-LGG,TCGA-HT-7620,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0
-LGG,Male,40.0,white,TCGA-LGG,TCGA-TM-A84M,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,1
-LGG,Male,40.0,white,TCGA-LGG,TCGA-DU-A7TG,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,40.0,white,TCGA-LGG,TCGA-S9-A6TW,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0,0
-LGG,Female,40.0,white,TCGA-LGG,TCGA-RY-A845,Mixed glioma,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-0,0,40.17,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,1,40.53,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-1,0,40.73,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,0,40.8,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,1,40.82,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,41.0,white,TCGA-LGG,TCGA-E1-A7Z6,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,41.0,white,TCGA-LGG,TCGA-P5-A5EX,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,41.0,white,TCGA-LGG,TCGA-HW-7490,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,41.0,white,TCGA-LGG,TCGA-QH-A6CS,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
-LGG,Female,41.0,white,TCGA-LGG,TCGA-TQ-A7RM,Mixed glioma,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,41.0,white,TCGA-LGG,TCGA-TM-A7CF,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,41.0,white,TCGA-LGG,TCGA-DU-7309,"Oligodendroglioma, anaplastic",1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
-LGG,Male,41.0,white,TCGA-LGG,TCGA-E1-5302,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,41.0,white,TCGA-LGG,TCGA-DU-7008,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
-LGG,Male,41.0,white,TCGA-LGG,TCGA-S9-A7QZ,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,41.0,white,TCGA-LGG,TCGA-DU-7015,"Oligodendroglioma, NOS",1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,41.0,white,TCGA-LGG,TCGA-HT-7874,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
-LGG,Male,41.0,white,TCGA-LGG,TCGA-FG-8188,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1
-LGG,Female,41.0,white,TCGA-LGG,TCGA-DB-A4XF,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,41.03,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,41.25,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,41.32,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,41.32,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,1,41.56,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,41.7,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,42.0,white,TCGA-LGG,TCGA-E1-5304,"Astrocytoma, anaplastic",1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,42.0,white,TCGA-LGG,TCGA-HW-A5KL,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,42.0,white,TCGA-GBM,TCGA-28-1752,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
-LGG,Male,42.0,white,TCGA-LGG,TCGA-HT-7485,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,42.0,white,TCGA-LGG,TCGA-TQ-A8XE,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1
-LGG,Male,42.0,black or african american,TCGA-LGG,TCGA-DU-A5TS,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,42.0,white,TCGA-LGG,TCGA-S9-A6WP,Mixed glioma,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
-LGG,Female,42.0,white,TCGA-LGG,TCGA-E1-5318,"Oligodendroglioma, NOS",0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
-LGG,Male,42.0,white,TCGA-LGG,TCGA-E1-A7YU,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,42.0,white,TCGA-LGG,TCGA-FG-8186,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
-0,0,42.01,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,42.47,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,42.68,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,43.0,white,TCGA-LGG,TCGA-DB-5280,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,43.0,white,TCGA-LGG,TCGA-QH-A6CW,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,1
-LGG,Male,43.0,black or african american,TCGA-LGG,TCGA-CS-5395,Mixed glioma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Female,43.0,white,TCGA-LGG,TCGA-QH-A65V,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,43.0,white,TCGA-LGG,TCGA-DH-A66D,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,43.0,white,TCGA-LGG,TCGA-IK-7675,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,43.0,white,TCGA-LGG,TCGA-HT-7692,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
-LGG,Male,43.0,white,TCGA-LGG,TCGA-S9-A7J1,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0
-LGG,Male,43.0,white,TCGA-LGG,TCGA-DU-7304,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,43.0,white,TCGA-GBM,TCGA-26-1442,Glioblastoma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,43.0,asian,TCGA-GBM,TCGA-02-2483,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,43.0,black or african american,TCGA-LGG,TCGA-DU-5872,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,43.0,white,TCGA-GBM,TCGA-06-0750,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-LGG,Female,43.0,white,TCGA-LGG,TCGA-TM-A7C3,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
-LGG,Male,43.0,white,TCGA-LGG,TCGA-DH-A7UU,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1
-LGG,Male,43.0,white,TCGA-LGG,TCGA-CS-6670,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,0,43.36,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,43.44,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,43.53,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,43.62,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,0,43.67,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,43.99,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,44.0,asian,TCGA-LGG,TCGA-F6-A8O4,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,44.0,white,TCGA-GBM,TCGA-06-6391,Glioblastoma,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-LGG,Female,44.0,white,TCGA-LGG,TCGA-S9-A7R8,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,44.0,white,TCGA-LGG,TCGA-TM-A84H,Mixed glioma,0,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,1,1
-LGG,Female,44.0,white,TCGA-LGG,TCGA-HT-7884,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,44.0,black or african american,TCGA-LGG,TCGA-CS-4942,"Astrocytoma, anaplastic",0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1
-LGG,Female,44.0,white,TCGA-LGG,TCGA-P5-A736,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,44.0,white,TCGA-GBM,TCGA-28-1747,Glioblastoma,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0
-LGG,Female,44.0,white,TCGA-LGG,TCGA-FG-A4MY,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,44.0,white,TCGA-LGG,TCGA-VM-A8CF,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
-LGG,Male,44.0,white,TCGA-LGG,TCGA-TM-A7CA,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,44.0,white,TCGA-LGG,TCGA-FG-A6J1,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,44.0,white,TCGA-GBM,TCGA-76-6663,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0
-LGG,Male,44.0,white,TCGA-LGG,TCGA-HT-7479,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,44.0,white,TCGA-LGG,TCGA-P5-A780,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,44.0,white,TCGA-LGG,TCGA-VV-A829,Mixed glioma,0,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
-0,0,44.18,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,44.25,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,44.56,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,44.57,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,44.63,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,44.65,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,44.94,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,45.0,white,TCGA-LGG,TCGA-KT-A7W1,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
-GBM,Female,45.0,white,TCGA-GBM,TCGA-06-5417,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1
-GBM,Female,45.0,white,TCGA-GBM,TCGA-06-5858,Glioblastoma,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,0,1
-GBM,Female,45.0,white,TCGA-GBM,TCGA-12-0818,Glioblastoma,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,45.0,white,TCGA-LGG,TCGA-DU-7290,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
-LGG,Female,45.0,white,TCGA-LGG,TCGA-HW-7495,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,45.0,white,TCGA-LGG,TCGA-DU-6397,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,45.0,white,TCGA-LGG,TCGA-RY-A847,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
-GBM,Male,45.0,asian,TCGA-GBM,TCGA-28-2514,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,45.0,white,TCGA-LGG,TCGA-E1-A7YO,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,45.0,white,TCGA-LGG,TCGA-RY-A83Y,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,45.0,white,TCGA-LGG,TCGA-S9-A7IQ,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,1,45.21,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,46.0,white,TCGA-LGG,TCGA-RY-A83X,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,46.0,white,TCGA-LGG,TCGA-DU-A5TY,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,46.0,white,TCGA-LGG,TCGA-E1-A7YL,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,46.0,white,TCGA-LGG,TCGA-S9-A6TX,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,46.0,white,TCGA-GBM,TCGA-06-0238,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,46.0,white,TCGA-LGG,TCGA-S9-A7R4,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
-GBM,Male,46.0,white,TCGA-GBM,TCGA-12-3650,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-LGG,Male,46.0,white,TCGA-LGG,TCGA-TM-A84R,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
-LGG,Male,46.0,white,TCGA-LGG,TCGA-S9-A6U0,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
-0,1,46.39,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,0,46.5,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-1,0,46.65,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,47.0,white,TCGA-LGG,TCGA-DB-A75M,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,47.0,white,TCGA-GBM,TCGA-06-1806,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,47.0,american indian or alaska native,TCGA-LGG,TCGA-HT-A617,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,47.0,white,TCGA-LGG,TCGA-FG-A60J,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,47.0,black or african american,TCGA-GBM,TCGA-26-A7UX,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Male,47.0,white,TCGA-LGG,TCGA-FG-A4MX,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,47.0,white,TCGA-LGG,TCGA-P5-A737,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,47.0,white,TCGA-LGG,TCGA-HT-A614,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
-GBM,Female,47.0,white,TCGA-GBM,TCGA-12-1599,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
-LGG,Female,47.0,white,TCGA-LGG,TCGA-EZ-7264,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,47.0,white,TCGA-LGG,TCGA-CS-5390,"Oligodendroglioma, NOS",0,0,0,1,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0
-LGG,Female,47.0,white,TCGA-LGG,TCGA-E1-A7YH,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,47.0,white,TCGA-GBM,TCGA-12-3644,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1
-LGG,Male,47.0,white,TCGA-LGG,TCGA-HT-8564,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1
-LGG,Male,47.0,not reported,TCGA-LGG,TCGA-RY-A840,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0
-GBM,Male,47.0,white,TCGA-GBM,TCGA-06-0211,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-GBM,Female,47.0,black or african american,TCGA-GBM,TCGA-19-5947,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-GBM,Female,47.0,white,TCGA-GBM,TCGA-32-4213,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
-GBM,Female,47.0,white,TCGA-GBM,TCGA-28-5219,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,47.0,white,TCGA-LGG,TCGA-QH-A6X4,Mixed glioma,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-1,1,47.24,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-0,0,47.34,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,0,47.36,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,1,47.47,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,47.59,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,47.61,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,1,47.82,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,48.0,white,TCGA-LGG,TCGA-DU-7302,"Oligodendroglioma, anaplastic",0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,48.0,white,TCGA-LGG,TCGA-DU-5849,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
-LGG,Male,48.0,white,TCGA-LGG,TCGA-QH-A6XC,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,48.0,white,TCGA-GBM,TCGA-19-0957,Glioblastoma,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,48.0,white,TCGA-GBM,TCGA-27-2519,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-LGG,Male,48.0,white,TCGA-LGG,TCGA-CS-6188,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-LGG,Male,48.0,white,TCGA-LGG,TCGA-TM-A84F,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,48.0,white,TCGA-LGG,TCGA-HT-A5R9,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
-GBM,Female,48.0,white,TCGA-GBM,TCGA-32-2616,Glioblastoma,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,0,1,1,1,1
-LGG,Female,48.0,white,TCGA-LGG,TCGA-S9-A6U2,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
-LGG,Male,48.0,white,TCGA-LGG,TCGA-FG-7636,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-LGG,Female,48.0,white,TCGA-LGG,TCGA-S9-A6TS,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,48.0,black or african american,TCGA-GBM,TCGA-12-0656,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
-LGG,Female,48.0,white,TCGA-LGG,TCGA-S9-A7IZ,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,48.0,white,TCGA-LGG,TCGA-WY-A85E,Mixed glioma,1,0,0,0,0,0,0,0,1,0,1,0,0,0,1,0,0,0,0,1
-GBM,Male,48.0,white,TCGA-GBM,TCGA-41-3915,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1
-GBM,Male,48.0,white,TCGA-GBM,TCGA-19-1787,Glioblastoma,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,1
-LGG,Female,48.0,white,TCGA-LGG,TCGA-R8-A73M,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,48.0,white,TCGA-LGG,TCGA-E1-5319,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,0,48.58,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,48.89,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,48.94,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,49.0,white,TCGA-GBM,TCGA-76-6664,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,1
-GBM,Male,49.0,white,TCGA-GBM,TCGA-12-0618,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,49.0,white,TCGA-LGG,TCGA-FG-7637,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,49.0,white,TCGA-GBM,TCGA-06-0132,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,49.0,black or african american,TCGA-GBM,TCGA-12-0819,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-LGG,Male,49.0,white,TCGA-LGG,TCGA-DH-A7UV,"Astrocytoma, anaplastic",1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1
-LGG,Female,49.0,black or african american,TCGA-LGG,TCGA-HT-8113,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
-LGG,Male,49.0,white,TCGA-LGG,TCGA-DH-A66F,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,49.0,white,TCGA-GBM,TCGA-16-1045,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Female,49.0,white,TCGA-LGG,TCGA-DH-A66G,"Oligodendroglioma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,49.0,white,TCGA-LGG,TCGA-FG-7643,Mixed glioma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,49.0,black or african american,TCGA-GBM,TCGA-14-0736,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Female,49.0,white,TCGA-LGG,TCGA-DU-5855,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,49.0,white,TCGA-GBM,TCGA-06-6389,Glioblastoma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,49.0,black or african american,TCGA-GBM,TCGA-14-0781,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-1,0,49.48,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-0,0,49.51,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-1,0,49.62,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,0,49.81,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,1,49.83,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,49.85,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,1,49.92,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,1,49.96,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,50.0,white,TCGA-GBM,TCGA-87-5896,Glioblastoma,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,50.0,white,TCGA-LGG,TCGA-FG-A710,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,50.0,white,TCGA-GBM,TCGA-06-0881,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Male,50.0,white,TCGA-LGG,TCGA-DH-A7US,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0
-GBM,Female,50.0,white,TCGA-GBM,TCGA-76-4932,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,50.0,white,TCGA-GBM,TCGA-06-2564,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,50.0,black or african american,TCGA-LGG,TCGA-HT-7604,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-LGG,Female,50.0,white,TCGA-LGG,TCGA-VM-A8C8,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,50.0,white,TCGA-LGG,TCGA-CS-4944,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0
-LGG,Male,50.0,white,TCGA-LGG,TCGA-S9-A6TY,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
-GBM,Male,50.0,black or african american,TCGA-GBM,TCGA-06-0749,Glioblastoma,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
-GBM,Female,50.0,white,TCGA-GBM,TCGA-14-0786,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,50.0,white,TCGA-LGG,TCGA-S9-A6TV,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,50.0,white,TCGA-GBM,TCGA-02-0003,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1
-0,0,50.16,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-1,0,50.47,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,1,50.47,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,1,50.64,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,51.0,white,TCGA-LGG,TCGA-DU-8164,"Oligodendroglioma, NOS",0,0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0
-GBM,Male,51.0,not reported,TCGA-GBM,TCGA-74-6577,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Female,51.0,white,TCGA-LGG,TCGA-HT-8104,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Male,51.0,white,TCGA-LGG,TCGA-DU-A5TR,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1
-LGG,Female,51.0,white,TCGA-LGG,TCGA-HT-A4DV,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,51.0,white,TCGA-GBM,TCGA-14-1827,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,51.0,white,TCGA-GBM,TCGA-06-5411,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Female,51.0,asian,TCGA-LGG,TCGA-HT-A619,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
-GBM,Male,51.0,white,TCGA-GBM,TCGA-19-2624,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,51.0,white,TCGA-GBM,TCGA-06-0166,Glioblastoma,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
-LGG,Male,51.0,white,TCGA-LGG,TCGA-DU-A76R,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
-GBM,Male,51.0,white,TCGA-GBM,TCGA-19-1389,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,51.0,asian,TCGA-LGG,TCGA-QH-A6CV,Mixed glioma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,51.0,white,TCGA-LGG,TCGA-HT-7693,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,51.0,white,TCGA-LGG,TCGA-CS-6665,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,51.0,white,TCGA-LGG,TCGA-TQ-A7RU,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,51.0,white,TCGA-GBM,TCGA-19-1386,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,51.0,white,TCGA-LGG,TCGA-DU-6405,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-GBM,Male,51.0,black or african american,TCGA-GBM,TCGA-RR-A6KB,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-GBM,Male,51.0,white,TCGA-GBM,TCGA-12-0662,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-1,0,51.09,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,0,51.14,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,0,51.25,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-0,1,51.9,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,51.96,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,52.0,white,TCGA-GBM,TCGA-27-2518,Glioblastoma,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,52.0,white,TCGA-LGG,TCGA-FG-A6J3,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,52.0,white,TCGA-LGG,TCGA-P5-A733,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,52.0,white,TCGA-LGG,TCGA-QH-A6CU,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,52.0,white,TCGA-LGG,TCGA-HT-7474,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,52.0,white,TCGA-GBM,TCGA-06-0879,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-LGG,Male,52.0,white,TCGA-LGG,TCGA-DH-A66B,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1
-LGG,Male,52.0,white,TCGA-LGG,TCGA-R8-A6ML,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
-LGG,Male,52.0,white,TCGA-LGG,TCGA-DU-6402,"Astrocytoma, anaplastic",0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,0,0
-LGG,Male,52.0,white,TCGA-LGG,TCGA-S9-A6UB,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,52.0,white,TCGA-GBM,TCGA-76-4935,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Male,52.0,white,TCGA-LGG,TCGA-S9-A6WL,"Astrocytoma, anaplastic",0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,52.0,white,TCGA-LGG,TCGA-E1-A7YK,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,52.0,white,TCGA-GBM,TCGA-14-1395,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,52.0,white,TCGA-GBM,TCGA-28-5216,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-GBM,Female,52.0,white,TCGA-GBM,TCGA-19-5950,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,52.0,white,TCGA-GBM,TCGA-28-1755,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,52.0,white,TCGA-GBM,TCGA-16-0850,Glioblastoma,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,52.0,white,TCGA-LGG,TCGA-DU-A7TD,Mixed glioma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,52.0,white,TCGA-GBM,TCGA-28-5208,Glioblastoma,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0
-LGG,Female,52.0,white,TCGA-LGG,TCGA-S9-A7J3,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,52.0,white,TCGA-GBM,TCGA-14-2554,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,1,52.4,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,52.41,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,52.43,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,52.43,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,0,52.67,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,1,52.69,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,1,52.74,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,53.0,black or african american,TCGA-GBM,TCGA-02-2485,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1
-GBM,Male,53.0,white,TCGA-GBM,TCGA-06-0686,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-GBM,Female,53.0,white,TCGA-GBM,TCGA-06-2561,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Male,53.0,white,TCGA-LGG,TCGA-DU-6394,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,1,0,1,0,0,1,1,0,0,1,0,0,0,0
-LGG,Male,53.0,white,TCGA-LGG,TCGA-HT-8106,"Astrocytoma, anaplastic",0,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-GBM,Female,53.0,white,TCGA-GBM,TCGA-06-6698,Glioblastoma,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,0,1
-GBM,Female,53.0,white,TCGA-GBM,TCGA-19-5956,Glioblastoma,1,0,1,1,1,1,0,1,0,0,1,1,0,1,0,1,1,1,0,1
-LGG,Female,53.0,white,TCGA-LGG,TCGA-DU-7300,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,1,0,1,0,0,0,1,0,0,1,0,0,0,1
-LGG,Male,53.0,white,TCGA-LGG,TCGA-HT-7677,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,53.0,white,TCGA-LGG,TCGA-DU-7294,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0
-LGG,Male,53.0,white,TCGA-LGG,TCGA-DU-7301,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,53.0,white,TCGA-GBM,TCGA-06-0747,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,53.0,white,TCGA-GBM,TCGA-06-0145,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,53.0,white,TCGA-GBM,TCGA-12-1088,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,53.0,white,TCGA-LGG,TCGA-DB-A4XH,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,53.0,black or african american,TCGA-LGG,TCGA-FG-A70Z,Mixed glioma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,53.0,white,TCGA-LGG,TCGA-CS-5396,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,53.0,asian,TCGA-LGG,TCGA-R8-A6MO,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
-GBM,Male,53.0,white,TCGA-GBM,TCGA-28-1753,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-GBM,Female,53.0,black or african american,TCGA-GBM,TCGA-06-A6S1,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,53.0,white,TCGA-GBM,TCGA-27-1835,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-0,1,53.11,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,1,53.24,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-0,0,53.78,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,1,53.83,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,1,53.85,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-0,1,53.96,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,54.0,white,TCGA-LGG,TCGA-DU-A76L,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-GBM,Male,54.0,white,TCGA-GBM,TCGA-06-0174,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
-LGG,Female,54.0,white,TCGA-LGG,TCGA-CS-5397,"Astrocytoma, anaplastic",0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-LGG,Female,54.0,white,TCGA-LGG,TCGA-S9-A7QW,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,54.0,black or african american,TCGA-GBM,TCGA-06-1084,Glioblastoma,0,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,1,0,0,0
-LGG,Female,54.0,white,TCGA-LGG,TCGA-RY-A83Z,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,54.0,white,TCGA-LGG,TCGA-DU-6399,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,1
-LGG,Male,54.0,white,TCGA-LGG,TCGA-QH-A65Z,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,54.0,white,TCGA-GBM,TCGA-06-0185,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,54.0,white,TCGA-GBM,TCGA-16-0849,Glioblastoma,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,54.0,white,TCGA-LGG,TCGA-HT-7467,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,54.0,white,TCGA-LGG,TCGA-DB-A64V,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0
-GBM,Male,54.0,white,TCGA-GBM,TCGA-76-6661,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Male,54.0,not reported,TCGA-LGG,TCGA-VM-A8CA,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,54.0,white,TCGA-LGG,TCGA-TM-A84G,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0
-GBM,Male,54.0,white,TCGA-GBM,TCGA-06-0154,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,54.0,white,TCGA-LGG,TCGA-HT-8105,"Oligodendroglioma, anaplastic",0,1,1,0,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,1
-GBM,Male,54.0,white,TCGA-GBM,TCGA-14-0789,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-GBM,Female,54.0,white,TCGA-GBM,TCGA-06-5408,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
-GBM,Male,54.0,white,TCGA-GBM,TCGA-02-0033,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,1
-GBM,Female,54.0,black or african american,TCGA-GBM,TCGA-4W-AA9T,Glioblastoma,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,54.0,white,TCGA-GBM,TCGA-06-0130,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
-LGG,Male,54.0,white,TCGA-LGG,TCGA-FG-5962,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,1,0,1,1,0,0,0,0
-0,1,54.4,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,54.49,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,0,54.55,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,55.0,not reported,TCGA-GBM,TCGA-74-6584,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,55.0,white,TCGA-LGG,TCGA-DB-A75K,Mixed glioma,0,0,1,0,0,0,1,0,1,0,0,1,1,0,0,0,0,0,0,0
-LGG,Female,55.0,white,TCGA-LGG,TCGA-HT-A4DS,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
-GBM,Male,55.0,white,TCGA-GBM,TCGA-06-0189,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,55.0,black or african american,TCGA-GBM,TCGA-RR-A6KC,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-GBM,Male,55.0,white,TCGA-GBM,TCGA-15-1446,Glioblastoma,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,55.0,black or african american,TCGA-LGG,TCGA-DU-A7TJ,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-GBM,Female,55.0,white,TCGA-GBM,TCGA-06-0645,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,55.0,white,TCGA-LGG,TCGA-P5-A77X,Mixed glioma,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,55.0,white,TCGA-GBM,TCGA-06-0213,Glioblastoma,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
-LGG,Female,55.0,white,TCGA-LGG,TCGA-DU-8168,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,1,0,1,0,1,0,0,0,0,0
-GBM,Male,55.0,white,TCGA-GBM,TCGA-12-0707,Glioblastoma,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-LGG,Male,55.0,white,TCGA-LGG,TCGA-HT-8011,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,55.0,white,TCGA-LGG,TCGA-E1-A7YJ,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,0,55.24,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,0,55.57,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-1,1,55.99,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,56.0,white,TCGA-GBM,TCGA-27-2524,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
-LGG,Female,56.0,white,TCGA-LGG,TCGA-DH-5144,"Oligodendroglioma, anaplastic",1,0,1,0,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0
-LGG,Male,56.0,white,TCGA-LGG,TCGA-DU-6410,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,56.0,white,TCGA-GBM,TCGA-27-1834,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,56.0,white,TCGA-GBM,TCGA-19-5958,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-LGG,Female,56.0,white,TCGA-LGG,TCGA-S9-A6WI,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,56.0,white,TCGA-LGG,TCGA-HT-7875,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
-LGG,Female,56.0,white,TCGA-LGG,TCGA-DB-A64X,"Astrocytoma, anaplastic",0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,56.0,white,TCGA-GBM,TCGA-19-1790,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-GBM,Male,56.0,white,TCGA-GBM,TCGA-19-5960,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,56.0,asian,TCGA-LGG,TCGA-DU-A7TB,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-GBM,Male,56.0,white,TCGA-GBM,TCGA-32-4211,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Female,56.0,white,TCGA-LGG,TCGA-QH-A6X8,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,1,0,0,0,0
-GBM,Female,56.0,white,TCGA-GBM,TCGA-12-5299,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,1,56.02,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,0,56.31,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-1,0,56.31,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,1,56.42,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-1,0,56.51,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,57.0,black or african american,TCGA-GBM,TCGA-14-1829,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,57.0,white,TCGA-GBM,TCGA-76-6280,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-GBM,Male,57.0,white,TCGA-GBM,TCGA-76-6191,Glioblastoma,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Female,57.0,black or african american,TCGA-GBM,TCGA-14-1450,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,57.0,white,TCGA-LGG,TCGA-CS-6668,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,57.0,white,TCGA-LGG,TCGA-DU-7018,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,1,0,1,0,0,0,1,0
-LGG,Male,57.0,white,TCGA-LGG,TCGA-E1-A7YD,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1
-GBM,Male,57.0,white,TCGA-GBM,TCGA-02-2470,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,57.0,white,TCGA-GBM,TCGA-26-6173,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,57.0,white,TCGA-LGG,TCGA-S9-A7IX,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-LGG,Female,57.0,white,TCGA-LGG,TCGA-DU-5854,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0
-GBM,Male,57.0,white,TCGA-GBM,TCGA-16-0848,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-LGG,Female,57.0,white,TCGA-LGG,TCGA-DU-8158,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,57.0,white,TCGA-GBM,TCGA-27-1830,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,57.0,white,TCGA-LGG,TCGA-S9-A6WQ,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,57.0,white,TCGA-LGG,TCGA-HT-8110,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-1,0,57.75,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,0,57.85,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-0,1,57.86,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,58.0,white,TCGA-LGG,TCGA-CS-6186,Mixed glioma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,58.0,white,TCGA-GBM,TCGA-32-2494,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,58.0,white,TCGA-GBM,TCGA-06-6390,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,58.0,white,TCGA-LGG,TCGA-HT-7689,"Oligodendroglioma, NOS",1,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-LGG,Female,58.0,white,TCGA-LGG,TCGA-DU-7010,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,58.0,black or african american,TCGA-LGG,TCGA-E1-A7YQ,"Oligodendroglioma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,58.0,white,TCGA-LGG,TCGA-E1-A7Z2,"Oligodendroglioma, NOS",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,58.0,white,TCGA-LGG,TCGA-VM-A8CD,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
-LGG,Male,58.0,white,TCGA-LGG,TCGA-HT-7684,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,58.0,white,TCGA-GBM,TCGA-19-5953,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
-GBM,Female,58.0,white,TCGA-GBM,TCGA-14-1823,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,58.0,white,TCGA-GBM,TCGA-12-1092,Glioblastoma,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,1
-LGG,Male,58.0,white,TCGA-LGG,TCGA-FG-A4MU,Mixed glioma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,58.0,not reported,TCGA-GBM,TCGA-74-6578,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0
-GBM,Male,58.0,white,TCGA-GBM,TCGA-12-1602,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,58.0,white,TCGA-GBM,TCGA-76-6662,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,1
-GBM,Male,58.0,white,TCGA-GBM,TCGA-06-5856,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,58.0,white,TCGA-LGG,TCGA-HT-A74K,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0
-LGG,Female,58.0,white,TCGA-LGG,TCGA-QH-A6X5,Mixed glioma,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,58.0,white,TCGA-GBM,TCGA-06-0192,Glioblastoma,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,0
-GBM,Female,58.0,white,TCGA-GBM,TCGA-06-6699,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-GBM,Male,58.0,white,TCGA-GBM,TCGA-76-4927,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-0,1,58.04,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,1,58.04,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,0,58.38,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,0,58.39,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,0,58.46,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-1,1,58.55,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,0,58.84,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,59.0,asian,TCGA-GBM,TCGA-06-2565,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,59.0,white,TCGA-GBM,TCGA-26-5133,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
-GBM,Female,59.0,black or african american,TCGA-GBM,TCGA-41-5651,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1
-GBM,Female,59.0,white,TCGA-GBM,TCGA-27-1838,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1
-LGG,Female,59.0,white,TCGA-LGG,TCGA-P5-A731,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,59.0,black or african american,TCGA-LGG,TCGA-FG-6688,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
-LGG,Female,59.0,white,TCGA-LGG,TCGA-S9-A6WM,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,59.0,white,TCGA-GBM,TCGA-12-5301,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-GBM,Female,59.0,white,TCGA-GBM,TCGA-06-0168,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Female,59.0,white,TCGA-LGG,TCGA-DH-A7UR,"Oligodendroglioma, anaplastic",0,0,1,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0
-LGG,Male,59.0,white,TCGA-LGG,TCGA-DB-A64O,Mixed glioma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-LGG,Male,59.0,white,TCGA-LGG,TCGA-DU-7013,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,59.0,white,TCGA-GBM,TCGA-28-2499,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,59.0,white,TCGA-LGG,TCGA-HT-7688,"Oligodendroglioma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
-GBM,Female,59.0,white,TCGA-GBM,TCGA-12-3646,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,59.0,white,TCGA-GBM,TCGA-32-2495,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,59.0,white,TCGA-GBM,TCGA-06-0745,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-LGG,Male,59.0,not reported,TCGA-LGG,TCGA-DB-5279,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0
-GBM,Male,59.0,white,TCGA-GBM,TCGA-41-2573,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,59.0,white,TCGA-GBM,TCGA-32-1970,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
-0,1,59.45,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-0,1,59.58,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,0,59.75,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-1,0,59.79,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,1,59.84,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,60.0,white,TCGA-GBM,TCGA-32-1991,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0
-GBM,Female,60.0,not reported,TCGA-GBM,TCGA-14-1034,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,1
-LGG,Female,60.0,white,TCGA-LGG,TCGA-DU-6403,Mixed glioma,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,60.0,white,TCGA-LGG,TCGA-HT-7860,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0
-LGG,Male,60.0,white,TCGA-LGG,TCGA-DU-A6S3,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,1,0,1,0,0,0,0,0
-GBM,Male,60.0,white,TCGA-GBM,TCGA-06-6701,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,60.0,white,TCGA-LGG,TCGA-HT-7694,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0
-GBM,Female,60.0,white,TCGA-GBM,TCGA-12-5295,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-GBM,Male,60.0,white,TCGA-GBM,TCGA-76-6286,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,1
-GBM,Male,60.0,white,TCGA-GBM,TCGA-28-6450,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0
-GBM,Male,60.0,white,TCGA-GBM,TCGA-14-0862,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0
-GBM,Male,60.0,white,TCGA-GBM,TCGA-12-0670,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-GBM,Male,60.0,white,TCGA-GBM,TCGA-06-5415,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,60.0,white,TCGA-GBM,TCGA-19-2629,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0
-GBM,Male,60.0,white,TCGA-GBM,TCGA-06-0646,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-LGG,Male,60.0,white,TCGA-LGG,TCGA-FG-A6IZ,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,60.0,white,TCGA-LGG,TCGA-DU-8165,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1
-GBM,Male,60.0,white,TCGA-GBM,TCGA-12-0619,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
-GBM,Male,60.0,white,TCGA-GBM,TCGA-12-3652,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,60.0,white,TCGA-LGG,TCGA-WY-A85D,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,60.0,white,TCGA-LGG,TCGA-DU-7006,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-0,0,60.18,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,0,60.37,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,0,60.82,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,61.0,white,TCGA-GBM,TCGA-28-1751,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,61.0,white,TCGA-GBM,TCGA-14-1043,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-GBM,Male,61.0,white,TCGA-GBM,TCGA-02-2466,Glioblastoma,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0
-GBM,Female,61.0,white,TCGA-GBM,TCGA-12-3648,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,61.0,white,TCGA-GBM,TCGA-06-0155,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Male,61.0,black or african american,TCGA-LGG,TCGA-HT-7608,Mixed glioma,0,0,1,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
-GBM,Female,61.0,white,TCGA-GBM,TCGA-06-0216,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
-GBM,Male,61.0,white,TCGA-GBM,TCGA-06-5414,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,61.0,white,TCGA-GBM,TCGA-14-1455,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
-LGG,Female,61.0,white,TCGA-LGG,TCGA-FG-A87Q,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,61.0,white,TCGA-LGG,TCGA-HT-7607,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
-LGG,Female,61.0,white,TCGA-LGG,TCGA-DU-8162,Mixed glioma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,61.0,white,TCGA-GBM,TCGA-06-0875,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,1
-GBM,Male,61.0,black or african american,TCGA-GBM,TCGA-4W-AA9R,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,1
-LGG,Female,61.0,white,TCGA-LGG,TCGA-TM-A84O,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,61.0,white,TCGA-GBM,TCGA-06-1800,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,0,1
-LGG,Male,61.0,white,TCGA-LGG,TCGA-DB-5281,Mixed glioma,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
-LGG,Female,61.0,white,TCGA-LGG,TCGA-DU-5852,Mixed glioma,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,1,61.03,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,1,61.5,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,0,61.68,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,62.0,white,TCGA-LGG,TCGA-IK-8125,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
-GBM,Female,62.0,white,TCGA-GBM,TCGA-02-0055,Glioblastoma,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,0,1
-LGG,Female,62.0,white,TCGA-LGG,TCGA-DU-A5TU,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,62.0,white,TCGA-GBM,TCGA-06-0190,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,1
-LGG,Female,62.0,white,TCGA-LGG,TCGA-E1-5307,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,62.0,white,TCGA-LGG,TCGA-DU-5874,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,62.0,white,TCGA-LGG,TCGA-HT-A74H,"Astrocytoma, anaplastic",0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-GBM,Female,62.0,white,TCGA-GBM,TCGA-12-1597,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-GBM,Male,62.0,white,TCGA-GBM,TCGA-27-2528,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,62.0,white,TCGA-LGG,TCGA-HT-8107,"Oligodendroglioma, NOS",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,62.0,white,TCGA-GBM,TCGA-06-0141,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,62.0,white,TCGA-LGG,TCGA-HT-7477,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,62.0,white,TCGA-GBM,TCGA-12-0821,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-GBM,Female,62.0,white,TCGA-GBM,TCGA-28-5215,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,62.0,white,TCGA-LGG,TCGA-FG-5964,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0
-LGG,Male,62.0,white,TCGA-LGG,TCGA-HT-7854,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,1,62.11,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-0,0,62.25,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,1,62.45,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,62.53,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,1,62.55,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-1,0,62.77,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,0,62.83,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,63.0,white,TCGA-GBM,TCGA-06-0157,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
-GBM,Male,63.0,white,TCGA-GBM,TCGA-32-2491,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,1,0,1
-GBM,Male,63.0,white,TCGA-GBM,TCGA-06-0195,Glioblastoma,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1
-LGG,Female,63.0,white,TCGA-LGG,TCGA-E1-A7YN,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,63.0,white,TCGA-GBM,TCGA-32-1977,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,63.0,white,TCGA-GBM,TCGA-06-5859,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,63.0,white,TCGA-GBM,TCGA-27-2523,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-LGG,Male,63.0,white,TCGA-LGG,TCGA-E1-A7YM,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
-GBM,Female,63.0,white,TCGA-GBM,TCGA-06-0137,Glioblastoma,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,63.0,white,TCGA-GBM,TCGA-26-1439,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,63.0,white,TCGA-GBM,TCGA-06-0184,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,1
-GBM,Male,63.0,white,TCGA-GBM,TCGA-76-6282,Glioblastoma,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0
-GBM,Female,63.0,white,TCGA-GBM,TCGA-06-0125,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
-LGG,Male,63.0,white,TCGA-LGG,TCGA-FG-6692,"Oligodendroglioma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Female,63.0,white,TCGA-GBM,TCGA-19-1390,Glioblastoma,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,1
-LGG,Female,63.0,white,TCGA-LGG,TCGA-DU-8161,Mixed glioma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,63.0,white,TCGA-LGG,TCGA-FG-A4MW,Mixed glioma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Male,63.0,white,TCGA-LGG,TCGA-TM-A84J,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,63.0,white,TCGA-GBM,TCGA-28-5218,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,63.0,white,TCGA-GBM,TCGA-12-0691,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,63.0,white,TCGA-GBM,TCGA-41-4097,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
-0,1,63.15,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,0,63.22,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-1,0,63.24,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,1,63.47,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,0,63.55,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,64.0,white,TCGA-LGG,TCGA-P5-A72Z,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,64.0,white,TCGA-LGG,TCGA-HW-A5KK,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,64.0,white,TCGA-LGG,TCGA-HT-8109,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0
-GBM,Female,64.0,white,TCGA-GBM,TCGA-06-6388,Glioblastoma,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-GBM,Male,64.0,white,TCGA-GBM,TCGA-02-2486,Glioblastoma,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,64.0,white,TCGA-GBM,TCGA-81-5910,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Female,64.0,asian,TCGA-GBM,TCGA-19-1786,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,64.0,white,TCGA-GBM,TCGA-06-6693,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,64.0,white,TCGA-GBM,TCGA-76-6285,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,64.0,white,TCGA-GBM,TCGA-14-0790,Glioblastoma,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0
-GBM,Male,64.0,black or african american,TCGA-GBM,TCGA-06-A7TK,Glioblastoma,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-LGG,Female,64.0,white,TCGA-LGG,TCGA-HT-8010,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
-GBM,Male,64.0,white,TCGA-GBM,TCGA-12-1089,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,64.0,white,TCGA-GBM,TCGA-06-6695,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-0,0,64.3,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,1,64.57,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,1,64.82,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,65.0,white,TCGA-GBM,TCGA-26-6174,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0
-GBM,Male,65.0,white,TCGA-GBM,TCGA-06-2567,Glioblastoma,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,65.0,white,TCGA-LGG,TCGA-DB-A64W,Mixed glioma,0,1,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
-GBM,Male,65.0,white,TCGA-GBM,TCGA-06-6697,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,65.0,white,TCGA-LGG,TCGA-HT-A5RA,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,65.0,white,TCGA-GBM,TCGA-15-0742,Glioblastoma,0,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0
-LGG,Male,65.0,white,TCGA-LGG,TCGA-WH-A86K,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,65.0,white,TCGA-GBM,TCGA-14-0812,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
-GBM,Male,65.0,white,TCGA-GBM,TCGA-06-0171,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-GBM,Female,65.0,white,TCGA-GBM,TCGA-06-0241,Glioblastoma,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,65.0,white,TCGA-GBM,TCGA-16-0861,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Female,65.0,white,TCGA-GBM,TCGA-26-5139,Glioblastoma,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-GBM,Male,65.0,white,TCGA-GBM,TCGA-32-1976,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0
-GBM,Male,65.0,white,TCGA-GBM,TCGA-28-2502,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
-GBM,Male,65.0,white,TCGA-GBM,TCGA-19-2623,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
-1,0,65.06,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,0,65.86,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,1,65.99,0,,,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,66.0,white,TCGA-GBM,TCGA-06-0128,Glioblastoma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,66.0,white,TCGA-LGG,TCGA-S9-A6UA,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-LGG,Male,66.0,white,TCGA-LGG,TCGA-QH-A6CX,"Astrocytoma, NOS",0,0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0
-GBM,Male,66.0,black or african american,TCGA-GBM,TCGA-76-6656,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0
-LGG,Female,66.0,white,TCGA-LGG,TCGA-DU-6400,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
-LGG,Male,66.0,white,TCGA-LGG,TCGA-HT-A61C,"Oligodendroglioma, anaplastic",0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-LGG,Male,66.0,white,TCGA-LGG,TCGA-DU-6393,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,66.0,white,TCGA-GBM,TCGA-12-1093,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Female,66.0,white,TCGA-GBM,TCGA-76-4934,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-GBM,Female,66.0,white,TCGA-GBM,TCGA-28-5209,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,66.0,white,TCGA-GBM,TCGA-14-1795,Glioblastoma,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,1
-GBM,Male,66.0,white,TCGA-GBM,TCGA-32-5222,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Male,66.0,black or african american,TCGA-LGG,TCGA-TQ-A7RP,Mixed glioma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
-LGG,Male,66.0,white,TCGA-LGG,TCGA-VW-A8FI,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1
-GBM,Female,66.0,white,TCGA-GBM,TCGA-14-1037,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
-GBM,Male,66.0,white,TCGA-GBM,TCGA-27-1831,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0
-LGG,Male,66.0,white,TCGA-LGG,TCGA-HT-7882,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
-GBM,Male,66.0,white,TCGA-GBM,TCGA-06-0214,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,0
-1,0,66.3,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,67.0,white,TCGA-GBM,TCGA-06-0744,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,67.0,white,TCGA-LGG,TCGA-CS-4941,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,67.0,white,TCGA-GBM,TCGA-06-0124,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
-GBM,Female,67.0,white,TCGA-GBM,TCGA-27-1833,Glioblastoma,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,67.0,white,TCGA-GBM,TCGA-28-5220,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,67.0,not reported,TCGA-GBM,TCGA-74-6573,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1
-GBM,Male,67.0,white,TCGA-GBM,TCGA-06-0219,Glioblastoma,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,67.0,white,TCGA-GBM,TCGA-32-2638,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-LGG,Male,67.0,white,TCGA-LGG,TCGA-HT-7475,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,67.0,white,TCGA-LGG,TCGA-DB-A64L,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0
-GBM,Male,67.0,white,TCGA-GBM,TCGA-14-0865,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
-LGG,Male,67.0,white,TCGA-LGG,TCGA-DU-7306,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,67.0,white,TCGA-GBM,TCGA-41-2572,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-GBM,Male,67.0,white,TCGA-GBM,TCGA-06-5413,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-1,0,67.0,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-0,0,67.29,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,0,67.41,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,0,67.59,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-0,0,67.9,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,68.0,white,TCGA-GBM,TCGA-19-4068,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,68.0,white,TCGA-LGG,TCGA-HW-A5KJ,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
-GBM,Male,68.0,black or african american,TCGA-GBM,TCGA-19-A6J4,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,68.0,white,TCGA-GBM,TCGA-32-1986,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-GBM,Male,68.0,white,TCGA-GBM,TCGA-76-4926,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,68.0,white,TCGA-GBM,TCGA-06-0169,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-GBM,Male,68.0,white,TCGA-GBM,TCGA-26-1799,Glioblastoma,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,68.0,black or african american,TCGA-GBM,TCGA-OX-A56R,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,68.0,white,TCGA-GBM,TCGA-06-0152,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-1,1,68.3,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,69.0,white,TCGA-GBM,TCGA-06-0187,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,69.0,asian,TCGA-GBM,TCGA-14-0787,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,69.0,white,TCGA-GBM,TCGA-12-0657,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,69.0,white,TCGA-LGG,TCGA-S9-A7R2,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,69.0,white,TCGA-GBM,TCGA-28-2513,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0,0
-GBM,Female,69.0,white,TCGA-GBM,TCGA-14-0817,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,69.0,white,TCGA-GBM,TCGA-06-0743,Glioblastoma,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-GBM,Male,69.0,white,TCGA-GBM,TCGA-19-1385,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-GBM,Male,69.0,black or african american,TCGA-GBM,TCGA-4W-AA9S,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-GBM,Female,69.0,white,TCGA-GBM,TCGA-32-1979,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-LGG,Female,69.0,white,TCGA-LGG,TCGA-DU-8167,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,69.0,white,TCGA-LGG,TCGA-DU-7292,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,69.0,white,TCGA-GBM,TCGA-19-1789,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,69.0,white,TCGA-GBM,TCGA-14-1453,Glioblastoma,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-0,1,69.16,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-1,1,69.61,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,70.0,white,TCGA-LGG,TCGA-FG-6690,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
-GBM,Male,70.0,white,TCGA-GBM,TCGA-14-1825,Glioblastoma,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1
-LGG,Male,70.0,white,TCGA-LGG,TCGA-DU-A5TT,"Oligodendroglioma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1
-LGG,Female,70.0,white,TCGA-LGG,TCGA-HT-A5RC,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Male,70.0,white,TCGA-LGG,TCGA-DH-A669,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0
-GBM,Female,70.0,white,TCGA-GBM,TCGA-76-4931,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Male,70.0,white,TCGA-LGG,TCGA-S9-A89V,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-GBM,Male,70.0,white,TCGA-GBM,TCGA-14-0740,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,1
-GBM,Male,70.0,white,TCGA-GBM,TCGA-19-2620,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,71.0,white,TCGA-GBM,TCGA-06-0188,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-LGG,Male,71.0,black or african american,TCGA-LGG,TCGA-E1-A7YS,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0
-GBM,Male,71.0,white,TCGA-GBM,TCGA-28-1757,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-GBM,Male,71.0,black or african american,TCGA-GBM,TCGA-06-0644,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-GBM,Female,71.0,white,TCGA-GBM,TCGA-76-6283,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1
-LGG,Female,71.0,white,TCGA-LGG,TCGA-P5-A72U,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
-GBM,Male,72.0,white,TCGA-GBM,TCGA-32-1980,Glioblastoma,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-GBM,Female,72.0,white,TCGA-GBM,TCGA-26-5135,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
-GBM,Male,72.0,white,TCGA-GBM,TCGA-28-5204,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,72.0,white,TCGA-GBM,TCGA-28-5213,Glioblastoma,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0
-GBM,Female,72.0,white,TCGA-GBM,TCGA-06-0173,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-GBM,Female,72.0,black or african american,TCGA-GBM,TCGA-RR-A6KA,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-GBM,Female,72.0,white,TCGA-GBM,TCGA-06-0210,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1
-GBM,Female,72.0,white,TCGA-GBM,TCGA-06-2563,Glioblastoma,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,72.0,white,TCGA-GBM,TCGA-19-5954,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0
-GBM,Female,72.0,black or african american,TCGA-GBM,TCGA-06-0876,Glioblastoma,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-GBM,Female,72.0,white,TCGA-GBM,TCGA-06-5410,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-1,0,72.53,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,73.0,white,TCGA-GBM,TCGA-28-1749,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-LGG,Female,73.0,white,TCGA-LGG,TCGA-DU-A7T6,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
-GBM,Male,73.0,white,TCGA-GBM,TCGA-32-4210,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-GBM,Female,73.0,black or african american,TCGA-GBM,TCGA-06-0649,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,73.0,not reported,TCGA-GBM,TCGA-74-6575,Glioblastoma,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
-GBM,Male,73.0,white,TCGA-GBM,TCGA-06-0158,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-LGG,Female,73.0,white,TCGA-LGG,TCGA-S9-A6WH,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,73.0,white,TCGA-GBM,TCGA-76-6660,Glioblastoma,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-LGG,Female,73.0,white,TCGA-LGG,TCGA-QH-A6X9,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,73.0,white,TCGA-GBM,TCGA-41-6646,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-0,1,73.9,0,,,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
-LGG,Female,74.0,black or african american,TCGA-LGG,TCGA-DU-7012,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,74.0,white,TCGA-GBM,TCGA-14-3476,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0
-LGG,Male,74.0,white,TCGA-LGG,TCGA-HT-7687,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,74.0,white,TCGA-GBM,TCGA-19-2631,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0
-LGG,Female,74.0,white,TCGA-LGG,TCGA-FG-A713,Mixed glioma,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,74.0,white,TCGA-GBM,TCGA-06-0878,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,74.0,white,TCGA-GBM,TCGA-76-6192,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,74.0,white,TCGA-GBM,TCGA-76-6657,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0,0
-GBM,Female,74.0,white,TCGA-GBM,TCGA-14-0871,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
-LGG,Female,74.0,white,TCGA-LGG,TCGA-DU-A6S8,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,74.0,white,TCGA-GBM,TCGA-12-0688,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-GBM,Male,74.0,white,TCGA-GBM,TCGA-26-5134,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
-0,0,74.43,0,,,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-1,0,74.8,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,75.0,white,TCGA-GBM,TCGA-06-2558,Glioblastoma,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-GBM,Female,75.0,white,TCGA-GBM,TCGA-12-0692,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,75.0,black or african american,TCGA-GBM,TCGA-12-0775,Glioblastoma,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,75.0,white,TCGA-GBM,TCGA-06-5418,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,75.0,white,TCGA-GBM,TCGA-41-2575,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,75.0,white,TCGA-GBM,TCGA-06-1087,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
-LGG,Male,75.0,white,TCGA-LGG,TCGA-HT-7616,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,75.0,white,TCGA-GBM,TCGA-12-1598,Glioblastoma,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-GBM,Female,75.0,white,TCGA-GBM,TCGA-06-0237,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,75.0,black or african american,TCGA-GBM,TCGA-12-0829,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-1,1,75.35,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,0,75.53,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-GBM,Male,76.0,white,TCGA-GBM,TCGA-06-0209,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-GBM,Female,76.0,white,TCGA-GBM,TCGA-06-6694,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,76.0,white,TCGA-GBM,TCGA-19-2625,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,1,0,1
-GBM,Male,76.0,black or african american,TCGA-GBM,TCGA-06-2557,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,76.0,white,TCGA-GBM,TCGA-19-5951,Glioblastoma,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-GBM,Male,76.0,white,TCGA-GBM,TCGA-76-4925,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-GBM,Female,76.0,white,TCGA-GBM,TCGA-32-1982,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
-GBM,Male,76.0,white,TCGA-GBM,TCGA-28-1745,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Female,76.0,white,TCGA-GBM,TCGA-76-4929,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,1
-GBM,Male,76.0,white,TCGA-GBM,TCGA-12-3649,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-1,1,76.41,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
-GBM,Female,77.0,white,TCGA-GBM,TCGA-28-2509,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1
-GBM,Male,77.0,not reported,TCGA-GBM,TCGA-74-6581,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,77.0,white,TCGA-GBM,TCGA-12-3651,Glioblastoma,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-GBM,Female,77.0,white,TCGA-GBM,TCGA-28-1746,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-GBM,Female,77.0,white,TCGA-GBM,TCGA-19-5959,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,77.0,white,TCGA-GBM,TCGA-06-0648,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,0,77.97,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,78.0,not reported,TCGA-GBM,TCGA-76-6193,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
-GBM,Female,78.0,white,TCGA-GBM,TCGA-14-1396,Glioblastoma,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,0,1
-GBM,Male,78.0,white,TCGA-GBM,TCGA-02-0047,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-GBM,Male,78.0,white,TCGA-GBM,TCGA-06-0877,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-GBM,Female,78.0,white,TCGA-GBM,TCGA-06-5412,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
-GBM,Female,78.0,black or african american,TCGA-GBM,TCGA-06-A5U1,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
-GBM,Female,78.0,white,TCGA-GBM,TCGA-26-5136,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1
-GBM,Male,78.0,white,TCGA-GBM,TCGA-14-0813,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-GBM,Female,78.0,white,TCGA-GBM,TCGA-12-0615,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,1,78.26,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,79.0,white,TCGA-GBM,TCGA-27-2526,Glioblastoma,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
-GBM,Male,79.0,black or african american,TCGA-GBM,TCGA-06-A6S0,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-GBM,Female,79.0,white,TCGA-GBM,TCGA-06-0939,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
-GBM,Male,80.0,white,TCGA-GBM,TCGA-32-2632,Glioblastoma,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0
-GBM,Male,81.0,white,TCGA-GBM,TCGA-06-2562,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
-GBM,Female,81.0,white,TCGA-GBM,TCGA-06-0119,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-GBM,Female,81.0,white,TCGA-GBM,TCGA-06-1804,Glioblastoma,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,81.0,white,TCGA-GBM,TCGA-19-1387,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Female,81.0,white,TCGA-GBM,TCGA-41-3393,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-GBM,Male,81.0,white,TCGA-GBM,TCGA-27-2527,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-GBM,Female,82.0,white,TCGA-GBM,TCGA-19-1791,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,82.0,white,TCGA-GBM,TCGA-32-2634,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,1
-1,1,82.32,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,83.0,white,TCGA-GBM,TCGA-19-2621,Glioblastoma,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-GBM,Male,83.0,white,TCGA-GBM,TCGA-19-5955,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0,0
-GBM,Male,83.0,white,TCGA-GBM,TCGA-06-2559,Glioblastoma,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,1
-GBM,Female,84.0,white,TCGA-GBM,TCGA-06-0122,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-1,1,84.79,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Female,85.0,white,TCGA-GBM,TCGA-76-4928,Glioblastoma,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
-GBM,Male,85.0,white,TCGA-GBM,TCGA-16-0846,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
-GBM,Male,86.0,white,TCGA-GBM,TCGA-06-0140,Glioblastoma,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
-GBM,Male,86.0,white,TCGA-GBM,TCGA-06-0126,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-GBM,Male,86.0,white,TCGA-GBM,TCGA-12-1600,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
-LGG,Male,87.0,white,TCGA-LGG,TCGA-DU-A76K,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-0,0,87.0,0,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-GBM,Male,88.0,white,TCGA-GBM,TCGA-41-3392,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
-GBM,Male,89.0,white,TCGA-GBM,TCGA-41-2571,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+grade,gender,age_at_diagnosis,race,primary_diagnosis,atrx,bcor,cic,csmd3,egfr,fat4,fubp1,grin2a,idh1,idh2,muc16,nf1,notch1,pdgfra,pik3ca,pik3r1,pten,rb1,smarca4,tp53
+LGG,Male,14.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,14.42,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,17.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,19.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,19.15,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,20.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,20.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,20.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,20.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,20.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+LGG,Male,20.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,20.23,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,20.32,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,20.84,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,20.98,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,21.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,21.0,white,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1
+LGG,Male,21.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,21.0,black or african american,Glioblastoma,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,21.67,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,21.76,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,22.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
+LGG,Female,22.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,22.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,22.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,22.0,white,Mixed glioma,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+LGG,1,22.65,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,22.82,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,22.84,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,23.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,23.0,white,Glioblastoma,1,1,1,1,1,1,1,1,0,1,1,1,0,1,1,1,0,1,1,1
+LGG,Male,23.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
+LGG,Female,23.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,23.0,white,Glioblastoma,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1
+LGG,Female,23.0,white,"Oligodendroglioma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,23.01,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,23.3,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,23.96,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,24.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+GBM,Female,24.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
+LGG,Female,24.0,not reported,"Oligodendroglioma, NOS",0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,24.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,24.0,white,"Astrocytoma, NOS",1,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+LGG,Male,24.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,24.0,white,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+GBM,Male,24.0,white,Glioblastoma,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,24.14,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,0,24.23,0,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,24.65,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,25.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,25.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,25.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,25.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,25.0,not reported,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,25.0,white,Mixed glioma,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,25.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0
+LGG,Female,25.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+GBM,Male,25.0,white,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,25.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,0,25.22,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,25.27,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,25.52,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,25.68,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,26.0,white,"Astrocytoma, NOS",1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+LGG,Male,26.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,26.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,26.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,26.0,white,Mixed glioma,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,26.0,white,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0
+LGG,1,26.12,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,26.47,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,26.57,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,27.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+LGG,Female,27.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+LGG,Male,27.0,white,"Astrocytoma, NOS",1,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1
+LGG,Female,27.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,27.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
+LGG,Female,27.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,27.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,27.0,white,"Oligodendroglioma, anaplastic",0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,27.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,27.79,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,27.85,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,27.88,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,28.0,white,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,28.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,28.0,white,Mixed glioma,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+LGG,Male,28.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
+LGG,Male,28.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,28.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,28.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,28.22,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,28.32,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,28.53,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,28.94,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,29.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,29.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,29.0,white,Mixed glioma,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+LGG,Male,29.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,29.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,29.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,29.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,29.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,29.0,black or african american,Mixed glioma,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0
+LGG,Male,29.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+LGG,Male,29.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,29.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,29.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,29.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,29.13,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,29.22,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,29.24,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,29.36,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,29.41,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,29.58,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,29.6,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,29.64,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,29.8,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,29.93,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,30.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,30.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,30.0,white,"Oligodendroglioma, anaplastic",1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+GBM,Male,30.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Female,30.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+LGG,Male,30.0,white,Mixed glioma,0,0,1,0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0
+LGG,Male,30.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
+LGG,Male,30.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,30.0,white,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,1,1
+LGG,Male,30.0,white,"Oligodendroglioma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,30.0,white,"Oligodendroglioma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,30.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,30.0,asian,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1
+LGG,Male,30.0,white,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,30.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,30.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+GBM,Female,30.0,black or african american,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,30.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,30.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,30.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,30.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1
+LGG,1,30.09,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,30.09,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,30.16,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,30.31,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,30.35,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,30.72,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,30.81,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,30.92,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,30.95,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,30.97,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,31.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+LGG,Female,31.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,31.0,white,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,31.0,white,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,31.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,31.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,31.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,31.0,white,"Oligodendroglioma, anaplastic",1,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+LGG,Male,31.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,31.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,31.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,31.0,not reported,Mixed glioma,0,0,1,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0
+LGG,Male,31.0,not reported,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,31.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,31.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,31.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,31.0,white,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,1
+LGG,Female,31.0,black or african american,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,0,31.03,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,31.29,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,31.42,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,31.48,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,31.51,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,31.51,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,31.72,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,31.75,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,31.82,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,31.95,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,31.99,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,32.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,32.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,32.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,32.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+LGG,Male,32.0,white,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+LGG,Female,32.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,32.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
+LGG,Female,32.0,white,Mixed glioma,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,32.0,white,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,32.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,32.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,1,0,0,1,0,1,0,0,0,0,1,0,0,0,1
+LGG,Male,32.0,white,Mixed glioma,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,32.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,32.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1
+LGG,0,32.15,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,32.32,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,32.33,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,32.37,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,32.45,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,32.47,0,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,32.54,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,1,32.73,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,33.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,1,0,1,0,0,0,0,0
+LGG,Female,33.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,33.0,white,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,33.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,33.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1
+LGG,Male,33.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,33.0,white,Glioblastoma,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
+LGG,Male,33.0,not reported,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,33.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+LGG,Male,33.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,33.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,33.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0
+LGG,Female,33.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,33.0,white,"Astrocytoma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+LGG,Female,33.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,33.0,black or african american,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+LGG,Male,33.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,33.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,33.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,33.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,1,33.02,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,33.16,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,33.21,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,33.27,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,33.48,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,33.53,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,33.53,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,33.93,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,33.96,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,34.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,34.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0
+LGG,Female,34.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,34.0,asian,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0
+LGG,Female,34.0,white,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,34.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0
+LGG,Male,34.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,34.0,white,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+LGG,Male,34.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,34.0,white,Glioblastoma,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,34.0,white,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,34.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,34.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,34.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0
+LGG,Male,34.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+LGG,Male,34.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,1,34.3,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,34.38,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,34.44,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,34.52,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,34.65,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,34.84,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,34.93,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,35.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+LGG,Female,35.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,35.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,35.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,35.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0
+LGG,Female,35.0,asian,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+LGG,Male,35.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,35.0,white,"Astrocytoma, anaplastic",1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,1,1,1,1
+LGG,Male,35.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,35.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,35.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,35.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,35.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1
+LGG,Female,35.0,white,Mixed glioma,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+LGG,Male,35.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0
+LGG,1,35.07,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,35.12,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,35.17,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,35.18,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,35.19,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,35.65,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,35.89,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,36.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+LGG,Male,36.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,36.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+LGG,Female,36.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+GBM,Male,36.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Male,36.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+LGG,Female,36.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1
+LGG,Male,36.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
+GBM,Female,36.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,36.0,not reported,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,36.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,36.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,36.0,white,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,36.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,36.0,white,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,36.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1
+LGG,Female,36.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,36.0,white,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,36.13,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,1,36.16,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,36.2,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,36.45,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,36.85,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,36.97,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,36.98,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,37.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,37.0,not reported,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+LGG,Female,37.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,37.0,white,Mixed glioma,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,37.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,37.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,37.0,white,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,37.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,37.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,37.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,37.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,37.0,black or african american,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,37.0,asian,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
+LGG,Male,37.0,white,"Oligodendroglioma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1
+LGG,0,37.09,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,37.14,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,37.22,0,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,37.29,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,37.44,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,37.65,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,38.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,38.0,white,Mixed glioma,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,38.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,38.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,38.0,white,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,38.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,38.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,38.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,38.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,38.0,white,Glioblastoma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,38.0,white,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,38.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,38.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+LGG,Male,38.0,white,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,38.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,38.0,black or african american,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,38.0,white,"Oligodendroglioma, NOS",0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,38.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,38.0,black or african american,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1
+LGG,Male,38.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,38.0,white,Mixed glioma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
+GBM,Female,38.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,38.0,white,"Astrocytoma, anaplastic",0,0,0,1,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
+LGG,Male,38.0,white,"Oligodendroglioma, NOS",1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,1,38.02,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,38.04,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,38.07,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,38.3,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,38.39,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,38.53,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,38.56,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,1,38.59,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,38.63,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,38.75,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,38.88,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,38.91,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,39.0,white,"Astrocytoma, NOS",0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,39.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+GBM,Male,39.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
+LGG,Male,39.0,white,"Astrocytoma, anaplastic",0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
+LGG,Male,39.0,white,Mixed glioma,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0
+GBM,Male,39.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+LGG,Male,39.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
+LGG,Male,39.0,black or african american,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,39.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,39.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,0
+GBM,Female,39.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Female,39.0,white,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,39.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
+LGG,Female,39.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,39.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,39.0,white,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,39.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,1,0,1,0,0,0,1,0,1,1,0,0,0,0
+LGG,Male,39.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
+LGG,1,39.01,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,0,39.16,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,39.95,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,39.98,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,40.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,40.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,40.0,black or african american,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,40.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Male,40.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+GBM,Male,40.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,40.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,40.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,40.0,white,"Astrocytoma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0
+LGG,Male,40.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Male,40.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
+GBM,Male,40.0,black or african american,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1
+LGG,Male,40.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0
+LGG,Male,40.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,1
+LGG,Male,40.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,40.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0,0
+LGG,Female,40.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+LGG,0,40.17,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,40.53,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,40.73,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,40.8,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,40.82,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,41.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,41.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,41.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,41.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
+LGG,Female,41.0,white,Mixed glioma,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,41.0,white,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,41.0,white,"Oligodendroglioma, anaplastic",1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+LGG,Male,41.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,41.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
+LGG,Male,41.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,41.0,white,"Oligodendroglioma, NOS",1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,41.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
+LGG,Male,41.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1
+LGG,Female,41.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,41.03,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,41.25,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,41.32,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,41.32,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,41.56,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,41.7,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,42.0,white,"Astrocytoma, anaplastic",1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,42.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,42.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
+LGG,Male,42.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,42.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1
+LGG,Male,42.0,black or african american,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,42.0,white,Mixed glioma,0,0,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+LGG,Female,42.0,white,"Oligodendroglioma, NOS",0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+LGG,Male,42.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,42.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+LGG,0,42.01,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,42.47,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,42.68,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,43.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,43.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,1
+LGG,Male,43.0,black or african american,Mixed glioma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Female,43.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,43.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,43.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,43.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
+LGG,Male,43.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0
+LGG,Male,43.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,43.0,white,Glioblastoma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,43.0,asian,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,43.0,black or african american,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,43.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+LGG,Female,43.0,white,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+LGG,Male,43.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1
+LGG,Male,43.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,43.36,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,43.44,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,43.53,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,43.62,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,0,43.67,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,43.99,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,44.0,asian,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,44.0,white,Glioblastoma,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+LGG,Female,44.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,44.0,white,Mixed glioma,0,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,0,1,1
+LGG,Female,44.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,44.0,black or african american,"Astrocytoma, anaplastic",0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,1
+LGG,Female,44.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,44.0,white,Glioblastoma,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0
+LGG,Female,44.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,44.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
+LGG,Male,44.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,44.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,44.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0
+LGG,Male,44.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,44.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,44.0,white,Mixed glioma,0,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+LGG,0,44.18,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,44.25,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,44.56,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,44.57,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,44.63,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,44.65,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,44.94,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,45.0,white,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+GBM,Female,45.0,white,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1
+GBM,Female,45.0,white,Glioblastoma,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,0,1
+GBM,Female,45.0,white,Glioblastoma,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,45.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
+LGG,Female,45.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,45.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,45.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
+GBM,Male,45.0,asian,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,45.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,45.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,45.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,45.21,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,46.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,46.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,46.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,46.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,46.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,46.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
+GBM,Male,46.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+LGG,Male,46.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+LGG,Male,46.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+LGG,1,46.39,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,46.5,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,0,46.65,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,47.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,47.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,47.0,american indian or alaska native,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,47.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,47.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Male,47.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,47.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,47.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
+GBM,Female,47.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
+LGG,Female,47.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,47.0,white,"Oligodendroglioma, NOS",0,0,0,1,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0
+LGG,Female,47.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,47.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1
+LGG,Male,47.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1
+LGG,Male,47.0,not reported,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0
+GBM,Male,47.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+GBM,Female,47.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+GBM,Female,47.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
+GBM,Female,47.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,47.0,white,Mixed glioma,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,1,47.24,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,47.34,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,0,47.36,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,47.47,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,47.59,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,47.61,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,47.82,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,48.0,white,"Oligodendroglioma, anaplastic",0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,48.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+LGG,Male,48.0,white,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,48.0,white,Glioblastoma,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,48.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+LGG,Male,48.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+LGG,Male,48.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,48.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+GBM,Female,48.0,white,Glioblastoma,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,0,1,1,1,1
+LGG,Female,48.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
+LGG,Male,48.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+LGG,Female,48.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,48.0,black or african american,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
+LGG,Female,48.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,48.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,1,0,0,0,1,0,0,0,0,1
+GBM,Male,48.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1
+GBM,Male,48.0,white,Glioblastoma,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,1
+LGG,Female,48.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,48.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,48.58,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,48.89,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,48.94,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,49.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,1
+GBM,Male,49.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,49.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,49.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,49.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+LGG,Male,49.0,white,"Astrocytoma, anaplastic",1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1
+LGG,Female,49.0,black or african american,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+LGG,Male,49.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,49.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Female,49.0,white,"Oligodendroglioma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,49.0,white,Mixed glioma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,49.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Female,49.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,49.0,white,Glioblastoma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,49.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,0,49.48,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,49.51,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,49.62,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,49.81,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,49.83,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,49.85,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,49.92,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,1,49.96,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,50.0,white,Glioblastoma,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,50.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,50.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Male,50.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0
+GBM,Female,50.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,50.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,50.0,black or african american,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+LGG,Female,50.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,50.0,white,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0
+LGG,Male,50.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+GBM,Male,50.0,black or african american,Glioblastoma,1,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
+GBM,Female,50.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,50.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,50.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1
+LGG,0,50.16,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,50.47,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,1,50.47,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,50.64,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,51.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0
+GBM,Male,51.0,not reported,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Female,51.0,white,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Male,51.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1
+LGG,Female,51.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,51.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,51.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Female,51.0,asian,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
+GBM,Male,51.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,51.0,white,Glioblastoma,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+LGG,Male,51.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
+GBM,Male,51.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,51.0,asian,Mixed glioma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,51.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,51.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,51.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,51.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,51.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+GBM,Male,51.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+GBM,Male,51.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,0,51.09,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,51.14,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,51.25,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,51.9,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,51.96,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,52.0,white,Glioblastoma,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,52.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,52.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,52.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,52.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,52.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+LGG,Male,52.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1
+LGG,Male,52.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+LGG,Male,52.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,0,0
+LGG,Male,52.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,52.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Male,52.0,white,"Astrocytoma, anaplastic",0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,52.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,52.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,52.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+GBM,Female,52.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,52.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,52.0,white,Glioblastoma,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,52.0,white,Mixed glioma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,52.0,white,Glioblastoma,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0
+LGG,Female,52.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,52.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,52.4,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,52.41,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,52.43,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,52.43,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,52.67,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,1,52.69,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,1,52.74,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,53.0,black or african american,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1
+GBM,Male,53.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+GBM,Female,53.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Male,53.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,1,0,1,0,0,1,1,0,0,1,0,0,0,0
+LGG,Male,53.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+GBM,Female,53.0,white,Glioblastoma,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,1,0,1
+GBM,Female,53.0,white,Glioblastoma,1,0,1,1,1,1,0,1,0,0,1,1,0,1,0,1,1,1,0,1
+LGG,Female,53.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,1,0,1,0,0,0,1,0,0,1,0,0,0,1
+LGG,Male,53.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,53.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0
+LGG,Male,53.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,53.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,53.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,53.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,53.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,53.0,black or african american,Mixed glioma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,53.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,53.0,asian,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
+GBM,Male,53.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+GBM,Female,53.0,black or african american,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,53.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,53.11,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,1,53.24,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,53.78,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,1,53.83,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,1,53.85,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,53.96,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,54.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+GBM,Male,54.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+LGG,Female,54.0,white,"Astrocytoma, anaplastic",0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+LGG,Female,54.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,54.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,1,0,0,0
+LGG,Female,54.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,54.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,1
+LGG,Male,54.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,54.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,54.0,white,Glioblastoma,1,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,54.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,54.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0
+GBM,Male,54.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Male,54.0,not reported,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,54.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0
+GBM,Male,54.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,54.0,white,"Oligodendroglioma, anaplastic",0,1,1,0,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,1
+GBM,Male,54.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+GBM,Female,54.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+GBM,Male,54.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,1
+GBM,Female,54.0,black or african american,Glioblastoma,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,54.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
+LGG,Male,54.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,1,0,1,1,0,0,0,0
+LGG,1,54.4,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,54.49,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,0,54.55,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,55.0,not reported,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,55.0,white,Mixed glioma,0,0,1,0,0,0,1,0,1,0,0,1,1,0,0,0,0,0,0,0
+LGG,Female,55.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
+GBM,Male,55.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,55.0,black or african american,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+GBM,Male,55.0,white,Glioblastoma,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,55.0,black or african american,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+GBM,Female,55.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,55.0,white,Mixed glioma,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,55.0,white,Glioblastoma,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0
+LGG,Female,55.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,1,0,1,0,1,0,0,0,0,0
+GBM,Male,55.0,white,Glioblastoma,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+LGG,Male,55.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,55.0,white,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,55.24,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,55.57,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,1,55.99,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,56.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
+LGG,Female,56.0,white,"Oligodendroglioma, anaplastic",1,0,1,0,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0
+LGG,Male,56.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,56.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,56.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+LGG,Female,56.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,56.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+LGG,Female,56.0,white,"Astrocytoma, anaplastic",0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,56.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+GBM,Male,56.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,56.0,asian,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+GBM,Male,56.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Female,56.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,1,0,0,0,0
+GBM,Female,56.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,1,56.02,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,56.31,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,56.31,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,56.42,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,56.51,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,57.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,57.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+GBM,Male,57.0,white,Glioblastoma,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Female,57.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,57.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,57.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,1,0,1,0,0,0,1,0
+LGG,Male,57.0,white,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1
+GBM,Male,57.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,57.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,57.0,white,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+LGG,Female,57.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0
+GBM,Male,57.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+LGG,Female,57.0,white,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,57.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,57.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,57.0,white,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,0,57.75,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,57.85,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,57.86,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,58.0,white,Mixed glioma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,58.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,58.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,58.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+LGG,Female,58.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,58.0,black or african american,"Oligodendroglioma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,58.0,white,"Oligodendroglioma, NOS",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,58.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
+LGG,Male,58.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,58.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
+GBM,Female,58.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,58.0,white,Glioblastoma,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,1
+LGG,Male,58.0,white,Mixed glioma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,58.0,not reported,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+GBM,Male,58.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,58.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,1
+GBM,Male,58.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,58.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0
+LGG,Female,58.0,white,Mixed glioma,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,58.0,white,Glioblastoma,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,0
+GBM,Female,58.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+GBM,Male,58.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,1,58.04,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,1,58.04,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,58.38,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,58.39,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,58.46,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,1,58.55,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,58.84,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,59.0,asian,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,59.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
+GBM,Female,59.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1
+GBM,Female,59.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1
+LGG,Female,59.0,white,Mixed glioma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,59.0,black or african american,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+LGG,Female,59.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,59.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+GBM,Female,59.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Female,59.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0
+LGG,Male,59.0,white,Mixed glioma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+LGG,Male,59.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,59.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,59.0,white,"Oligodendroglioma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
+GBM,Female,59.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,59.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,59.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+LGG,Male,59.0,not reported,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0
+GBM,Male,59.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,59.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
+LGG,1,59.45,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,59.58,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,59.75,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,0,59.79,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,1,59.84,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,60.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0
+GBM,Female,60.0,not reported,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,1
+LGG,Female,60.0,white,Mixed glioma,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,60.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0
+LGG,Male,60.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,1,0,1,0,0,0,0,0
+GBM,Male,60.0,white,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,60.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0
+GBM,Female,60.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+GBM,Male,60.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,1
+GBM,Male,60.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0
+GBM,Male,60.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0
+GBM,Male,60.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+GBM,Male,60.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,60.0,white,Glioblastoma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0
+GBM,Male,60.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+LGG,Male,60.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,60.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1
+GBM,Male,60.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
+GBM,Male,60.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,60.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,60.0,white,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+LGG,0,60.18,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,0,60.37,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,0,60.82,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,61.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,61.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+GBM,Male,61.0,white,Glioblastoma,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0
+GBM,Female,61.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,61.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Male,61.0,black or african american,Mixed glioma,0,0,1,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+GBM,Female,61.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
+GBM,Male,61.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,61.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+LGG,Female,61.0,white,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,61.0,white,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
+LGG,Female,61.0,white,Mixed glioma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,61.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,1
+GBM,Male,61.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,1
+LGG,Female,61.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,61.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,0,1
+LGG,Male,61.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+LGG,Female,61.0,white,Mixed glioma,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,1,61.03,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,1,61.5,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,61.68,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,62.0,white,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+GBM,Female,62.0,white,Glioblastoma,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,0,1
+LGG,Female,62.0,white,"Astrocytoma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,62.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,1
+LGG,Female,62.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,62.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,62.0,white,"Astrocytoma, anaplastic",0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+GBM,Female,62.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+GBM,Male,62.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,62.0,white,"Oligodendroglioma, NOS",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,62.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,62.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,62.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+GBM,Female,62.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,62.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0
+LGG,Male,62.0,white,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,1,62.11,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,62.25,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,62.45,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,62.53,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,1,62.55,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,62.77,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,62.83,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,63.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
+GBM,Male,63.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,1,0,1
+GBM,Male,63.0,white,Glioblastoma,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1
+LGG,Female,63.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,63.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,63.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,63.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+LGG,Male,63.0,white,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+GBM,Female,63.0,white,Glioblastoma,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,63.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,63.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,1
+GBM,Male,63.0,white,Glioblastoma,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0
+GBM,Female,63.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
+LGG,Male,63.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Female,63.0,white,Glioblastoma,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,1
+LGG,Female,63.0,white,Mixed glioma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,63.0,white,Mixed glioma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Male,63.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,63.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,63.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,63.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
+LGG,1,63.15,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,63.22,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,0,63.24,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,1,63.47,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,63.55,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,64.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,64.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,64.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0
+GBM,Female,64.0,white,Glioblastoma,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+GBM,Male,64.0,white,Glioblastoma,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,64.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Female,64.0,asian,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,64.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,64.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,64.0,white,Glioblastoma,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0
+GBM,Male,64.0,black or african american,Glioblastoma,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+LGG,Female,64.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0
+GBM,Male,64.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,64.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+LGG,0,64.3,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,1,64.57,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,1,64.82,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,65.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0
+GBM,Male,65.0,white,Glioblastoma,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,65.0,white,Mixed glioma,0,1,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0
+GBM,Male,65.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,65.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,65.0,white,Glioblastoma,0,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+LGG,Male,65.0,white,"Astrocytoma, NOS",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,65.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
+GBM,Male,65.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+GBM,Female,65.0,white,Glioblastoma,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,65.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Female,65.0,white,Glioblastoma,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+GBM,Male,65.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0
+GBM,Male,65.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
+GBM,Male,65.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
+GBM,0,65.06,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,65.86,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,1,65.99,0,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,66.0,white,Glioblastoma,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,66.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+LGG,Male,66.0,white,"Astrocytoma, NOS",0,0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0
+GBM,Male,66.0,black or african american,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0
+LGG,Female,66.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+LGG,Male,66.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+LGG,Male,66.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,66.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Female,66.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+GBM,Female,66.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,66.0,white,Glioblastoma,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,1
+GBM,Male,66.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Male,66.0,black or african american,Mixed glioma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
+LGG,Male,66.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1
+GBM,Female,66.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+GBM,Male,66.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0
+LGG,Male,66.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+GBM,Male,66.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,0
+GBM,0,66.3,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,67.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,67.0,white,"Astrocytoma, anaplastic",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,67.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
+GBM,Female,67.0,white,Glioblastoma,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,67.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,67.0,not reported,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1
+GBM,Male,67.0,white,Glioblastoma,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,67.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+LGG,Male,67.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,67.0,white,"Oligodendroglioma, NOS",0,0,1,0,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0
+GBM,Male,67.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+LGG,Male,67.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,67.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+GBM,Male,67.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+GBM,0,67.0,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,67.29,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,67.41,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,67.59,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,0,67.9,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,68.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,68.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+GBM,Male,68.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,68.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+GBM,Male,68.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,68.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+GBM,Male,68.0,white,Glioblastoma,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,68.0,black or african american,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,68.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+GBM,1,68.3,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,69.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,69.0,asian,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,69.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,69.0,white,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,69.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0,0
+GBM,Female,69.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,69.0,white,Glioblastoma,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+GBM,Male,69.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+GBM,Male,69.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+GBM,Female,69.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+LGG,Female,69.0,white,Mixed glioma,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,69.0,white,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,69.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,69.0,white,Glioblastoma,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+LGG,1,69.16,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,1,69.61,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,70.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1
+GBM,Male,70.0,white,Glioblastoma,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1
+LGG,Male,70.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1
+LGG,Female,70.0,white,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Male,70.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0
+GBM,Female,70.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Male,70.0,white,"Astrocytoma, anaplastic",1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+GBM,Male,70.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,1
+GBM,Male,70.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,71.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+LGG,Male,71.0,black or african american,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0
+GBM,Male,71.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+GBM,Male,71.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+GBM,Female,71.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1
+LGG,Female,71.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+GBM,Male,72.0,white,Glioblastoma,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+GBM,Female,72.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+GBM,Male,72.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,72.0,white,Glioblastoma,0,0,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0
+GBM,Female,72.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+GBM,Female,72.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+GBM,Female,72.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1
+GBM,Female,72.0,white,Glioblastoma,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,72.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+GBM,Female,72.0,black or african american,Glioblastoma,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+GBM,Female,72.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+GBM,0,72.53,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,73.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+LGG,Female,73.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
+GBM,Male,73.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+GBM,Female,73.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,73.0,not reported,Glioblastoma,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+GBM,Male,73.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,Female,73.0,white,Mixed glioma,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,73.0,white,Glioblastoma,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+LGG,Female,73.0,white,"Oligodendroglioma, NOS",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,73.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+LGG,1,73.9,0,,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+LGG,Female,74.0,black or african american,"Astrocytoma, anaplastic",0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,74.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0
+LGG,Male,74.0,white,"Oligodendroglioma, anaplastic",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,74.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0
+LGG,Female,74.0,white,Mixed glioma,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,74.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,74.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,74.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0,0
+GBM,Female,74.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
+LGG,Female,74.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,74.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+GBM,Male,74.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+LGG,0,74.43,0,,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,74.8,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,75.0,white,Glioblastoma,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+GBM,Female,75.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,75.0,black or african american,Glioblastoma,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,75.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,75.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,75.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
+LGG,Male,75.0,white,"Oligodendroglioma, anaplastic",0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,75.0,white,Glioblastoma,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+GBM,Female,75.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,75.0,black or african american,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+GBM,1,75.35,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,75.53,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,Male,76.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+GBM,Female,76.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,76.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,1,0,1
+GBM,Male,76.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,76.0,white,Glioblastoma,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+GBM,Male,76.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+GBM,Female,76.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
+GBM,Male,76.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Female,76.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,1
+GBM,Male,76.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,1,76.41,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+GBM,Female,77.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1
+GBM,Male,77.0,not reported,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,77.0,white,Glioblastoma,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+GBM,Female,77.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+GBM,Female,77.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,77.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,0,77.97,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,78.0,not reported,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
+GBM,Female,78.0,white,Glioblastoma,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,0,1
+GBM,Male,78.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+GBM,Male,78.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+GBM,Female,78.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
+GBM,Female,78.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+GBM,Female,78.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1
+GBM,Male,78.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+GBM,Female,78.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,1,78.26,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,79.0,white,Glioblastoma,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0
+GBM,Male,79.0,black or african american,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+GBM,Female,79.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+GBM,Male,80.0,white,Glioblastoma,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0
+GBM,Male,81.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+GBM,Female,81.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+GBM,Female,81.0,white,Glioblastoma,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,81.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Female,81.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+GBM,Male,81.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+GBM,Female,82.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,82.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,1
+GBM,1,82.32,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,83.0,white,Glioblastoma,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+GBM,Male,83.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0,0
+GBM,Male,83.0,white,Glioblastoma,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,1
+GBM,Female,84.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,1,84.79,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Female,85.0,white,Glioblastoma,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+GBM,Male,85.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1
+GBM,Male,86.0,white,Glioblastoma,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+GBM,Male,86.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+GBM,Male,86.0,white,Glioblastoma,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1
+LGG,Male,87.0,white,"Oligodendroglioma, NOS",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+LGG,0,87.0,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+GBM,Male,88.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+GBM,Male,89.0,white,Glioblastoma,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
