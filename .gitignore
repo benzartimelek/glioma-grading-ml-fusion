@@ -1,0 +1,150 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Virtual environment managers
+.venv/
+env/
+venv/
+venv3/
+.conda/
+.venv/*
+venv/*
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+*.manifest
+*.spec
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS and Windows
+.DS_Store
+Thumbs.db
+
+# Python bytecode and config
+*.pyo
+*.pyd
+
+# MyPy
+.mypy_cache/
+
+# Rope
+.ropeproject/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.nbconvert.ipynb
+
+# Notebook checkpoints and outputs
+# (optionally keep .ipynb if you want)
+.ipynb_checkpoints/
+output/
+outputs/
+
+# Notebook and interactive session state
+*.sqlite
+*.db
+*.db-journal
+
+# Encrypted or secret files
+.env
+.env.*
+secrets.yaml
+credentials.json
+
+# Logs and runtime files
+logs/
+*.log
+debug.log
+*.out
+
+# Machine learning artifacts
+models/
+checkpoints/
+weights/
+*.h5
+*.hdf5
+*.ckpt
+*.pth
+*.pt
+*.pkl
+*.joblib
+*.sav
+
+# Data files (raw/processed) - large binary/text datasets
+data/
+data_raw/
+data_processed/
+datasets/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.npy
+*.npz
+
+# TensorBoard
+runs/
+tb_records/
+.tensorboard
+
+# ML frameworks cache and metadata
+.keras/
+.cache/
+.cache/
+checkpoint
+onnx_models/
+
+# Packaging and lock files (optional)
+pipfile.lock
+Pipfile.lock
+
+# Misc
+*.stackdump
+.idea/
